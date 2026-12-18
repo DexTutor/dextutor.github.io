@@ -1,0 +1,1392 @@
+{
+ "format": "wv-scene-2",
+ "frame": "each node's meshes are in its link's frame: the recordings' st_link_pos / st_link_quat (wxyz) place the node in the world (z up)",
+ "files": {
+  "robot": "robot_<variant>.glb (real | standin)",
+  "objects": "objects.glb"
+ },
+ "links": [
+  {
+   "node": "L0",
+   "link": "robot/Base_Mount",
+   "entity": "robot",
+   "faces": 12022,
+   "faces_raw": 15580,
+   "file": "robot"
+  },
+  {
+   "node": "L1",
+   "link": "robot/Base_R",
+   "entity": "robot",
+   "faces": 700,
+   "faces_raw": 4090,
+   "file": "robot"
+  },
+  {
+   "node": "L2",
+   "link": "robot/Link1_R",
+   "entity": "robot",
+   "faces": 1932,
+   "faces_raw": 11270,
+   "file": "robot"
+  },
+  {
+   "node": "L3",
+   "link": "robot/Link2_R",
+   "entity": "robot",
+   "faces": 4384,
+   "faces_raw": 25574,
+   "file": "robot"
+  },
+  {
+   "node": "L4",
+   "link": "robot/Link3_R",
+   "entity": "robot",
+   "faces": 2178,
+   "faces_raw": 12708,
+   "file": "robot"
+  },
+  {
+   "node": "L5",
+   "link": "robot/Link4_R",
+   "entity": "robot",
+   "faces": 4332,
+   "faces_raw": 25268,
+   "file": "robot"
+  },
+  {
+   "node": "L6",
+   "link": "robot/Link5_R",
+   "entity": "robot",
+   "faces": 4102,
+   "faces_raw": 23932,
+   "file": "robot"
+  },
+  {
+   "node": "L7",
+   "link": "robot/Link6_R",
+   "entity": "robot",
+   "faces": 1066,
+   "faces_raw": 6216,
+   "file": "robot"
+  },
+  {
+   "node": "L8",
+   "link": "robot/Link7_R",
+   "entity": "robot",
+   "faces": 8893,
+   "faces_raw": 51546,
+   "file": "robot"
+  },
+  {
+   "node": "L9",
+   "link": "robot/right_wrist_connector",
+   "entity": "robot",
+   "faces": 4370,
+   "faces_raw": 25490,
+   "file": "robot"
+  },
+  {
+   "node": "L10",
+   "link": "robot/right_hand_palm_link",
+   "entity": "robot",
+   "faces": 1438,
+   "faces_raw": 8396,
+   "file": "robot"
+  },
+  {
+   "node": "L11",
+   "link": "robot/right_hand_finger1_link1",
+   "entity": "robot",
+   "faces": 949,
+   "faces_raw": 5552,
+   "file": "robot"
+  },
+  {
+   "node": "L12",
+   "link": "robot/right_hand_finger1_link2",
+   "entity": "robot",
+   "faces": 334,
+   "faces_raw": 1954,
+   "file": "robot"
+  },
+  {
+   "node": "L13",
+   "link": "robot/right_hand_finger1_link3",
+   "entity": "robot",
+   "faces": 946,
+   "faces_raw": 5520,
+   "file": "robot"
+  },
+  {
+   "node": "L14",
+   "link": "robot/right_hand_finger1_link4",
+   "entity": "robot",
+   "faces": 1830,
+   "faces_raw": 10676,
+   "file": "robot"
+  },
+  {
+   "node": "L15",
+   "link": "robot/right_hand_finger1_link2_softbody",
+   "entity": "robot",
+   "faces": 998,
+   "faces_raw": 5820,
+   "file": "robot"
+  },
+  {
+   "node": "L16",
+   "link": "robot/right_hand_finger2_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1064,
+   "file": "robot"
+  },
+  {
+   "node": "L17",
+   "link": "robot/right_hand_finger2_link2",
+   "entity": "robot",
+   "faces": 982,
+   "faces_raw": 5742,
+   "file": "robot"
+  },
+  {
+   "node": "L18",
+   "link": "robot/right_hand_finger2_link3",
+   "entity": "robot",
+   "faces": 608,
+   "faces_raw": 3556,
+   "file": "robot"
+  },
+  {
+   "node": "L19",
+   "link": "robot/right_hand_finger2_link4",
+   "entity": "robot",
+   "faces": 1720,
+   "faces_raw": 10040,
+   "file": "robot"
+  },
+  {
+   "node": "L20",
+   "link": "robot/right_hand_finger3_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1098,
+   "file": "robot"
+  },
+  {
+   "node": "L21",
+   "link": "robot/right_hand_finger3_link2",
+   "entity": "robot",
+   "faces": 1001,
+   "faces_raw": 5846,
+   "file": "robot"
+  },
+  {
+   "node": "L22",
+   "link": "robot/right_hand_finger3_link3",
+   "entity": "robot",
+   "faces": 620,
+   "faces_raw": 3624,
+   "file": "robot"
+  },
+  {
+   "node": "L23",
+   "link": "robot/right_hand_finger3_link4",
+   "entity": "robot",
+   "faces": 1742,
+   "faces_raw": 10168,
+   "file": "robot"
+  },
+  {
+   "node": "L24",
+   "link": "robot/right_hand_finger4_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1068,
+   "file": "robot"
+  },
+  {
+   "node": "L25",
+   "link": "robot/right_hand_finger4_link2",
+   "entity": "robot",
+   "faces": 992,
+   "faces_raw": 5800,
+   "file": "robot"
+  },
+  {
+   "node": "L26",
+   "link": "robot/right_hand_finger4_link3",
+   "entity": "robot",
+   "faces": 608,
+   "faces_raw": 3554,
+   "file": "robot"
+  },
+  {
+   "node": "L27",
+   "link": "robot/right_hand_finger4_link4",
+   "entity": "robot",
+   "faces": 1726,
+   "faces_raw": 10076,
+   "file": "robot"
+  },
+  {
+   "node": "L28",
+   "link": "robot/right_hand_finger5_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1068,
+   "file": "robot"
+  },
+  {
+   "node": "L29",
+   "link": "robot/right_hand_finger5_link2",
+   "entity": "robot",
+   "faces": 991,
+   "faces_raw": 5790,
+   "file": "robot"
+  },
+  {
+   "node": "L30",
+   "link": "robot/right_hand_finger5_link3",
+   "entity": "robot",
+   "faces": 612,
+   "faces_raw": 3582,
+   "file": "robot"
+  },
+  {
+   "node": "L31",
+   "link": "robot/right_hand_finger5_link4",
+   "entity": "robot",
+   "faces": 1760,
+   "faces_raw": 10268,
+   "file": "robot"
+  },
+  {
+   "node": "L32",
+   "link": "robot/Base_L",
+   "entity": "robot",
+   "faces": 700,
+   "faces_raw": 4090,
+   "file": "robot"
+  },
+  {
+   "node": "L33",
+   "link": "robot/Link1_L",
+   "entity": "robot",
+   "faces": 1932,
+   "faces_raw": 11270,
+   "file": "robot"
+  },
+  {
+   "node": "L34",
+   "link": "robot/Link2_L",
+   "entity": "robot",
+   "faces": 4384,
+   "faces_raw": 25574,
+   "file": "robot"
+  },
+  {
+   "node": "L35",
+   "link": "robot/Link3_L",
+   "entity": "robot",
+   "faces": 2178,
+   "faces_raw": 12708,
+   "file": "robot"
+  },
+  {
+   "node": "L36",
+   "link": "robot/Link4_L",
+   "entity": "robot",
+   "faces": 4332,
+   "faces_raw": 25268,
+   "file": "robot"
+  },
+  {
+   "node": "L37",
+   "link": "robot/Link5_L",
+   "entity": "robot",
+   "faces": 4032,
+   "faces_raw": 23520,
+   "file": "robot"
+  },
+  {
+   "node": "L38",
+   "link": "robot/Link6_L",
+   "entity": "robot",
+   "faces": 1066,
+   "faces_raw": 6216,
+   "file": "robot"
+  },
+  {
+   "node": "L39",
+   "link": "robot/Link7_L",
+   "entity": "robot",
+   "faces": 8878,
+   "faces_raw": 51142,
+   "file": "robot"
+  },
+  {
+   "node": "L40",
+   "link": "robot/left_wrist_connector",
+   "entity": "robot",
+   "faces": 4370,
+   "faces_raw": 25490,
+   "file": "robot"
+  },
+  {
+   "node": "L41",
+   "link": "robot/left_hand_palm_link",
+   "entity": "robot",
+   "faces": 1436,
+   "faces_raw": 8390,
+   "file": "robot"
+  },
+  {
+   "node": "L42",
+   "link": "robot/left_hand_finger1_link1",
+   "entity": "robot",
+   "faces": 1082,
+   "faces_raw": 6316,
+   "file": "robot"
+  },
+  {
+   "node": "L43",
+   "link": "robot/left_hand_finger1_link2",
+   "entity": "robot",
+   "faces": 334,
+   "faces_raw": 1958,
+   "file": "robot"
+  },
+  {
+   "node": "L44",
+   "link": "robot/left_hand_finger1_link3",
+   "entity": "robot",
+   "faces": 956,
+   "faces_raw": 5584,
+   "file": "robot"
+  },
+  {
+   "node": "L45",
+   "link": "robot/left_hand_finger1_link4",
+   "entity": "robot",
+   "faces": 1804,
+   "faces_raw": 10520,
+   "file": "robot"
+  },
+  {
+   "node": "L46",
+   "link": "robot/left_hand_finger1_link2_softbody",
+   "entity": "robot",
+   "faces": 972,
+   "faces_raw": 5676,
+   "file": "robot"
+  },
+  {
+   "node": "L47",
+   "link": "robot/left_hand_finger2_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1056,
+   "file": "robot"
+  },
+  {
+   "node": "L48",
+   "link": "robot/left_hand_finger2_link2",
+   "entity": "robot",
+   "faces": 1018,
+   "faces_raw": 5938,
+   "file": "robot"
+  },
+  {
+   "node": "L49",
+   "link": "robot/left_hand_finger2_link3",
+   "entity": "robot",
+   "faces": 614,
+   "faces_raw": 3586,
+   "file": "robot"
+  },
+  {
+   "node": "L50",
+   "link": "robot/left_hand_finger2_link4",
+   "entity": "robot",
+   "faces": 1756,
+   "faces_raw": 10256,
+   "file": "robot"
+  },
+  {
+   "node": "L51",
+   "link": "robot/left_hand_finger3_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1096,
+   "file": "robot"
+  },
+  {
+   "node": "L52",
+   "link": "robot/left_hand_finger3_link2",
+   "entity": "robot",
+   "faces": 1043,
+   "faces_raw": 6086,
+   "file": "robot"
+  },
+  {
+   "node": "L53",
+   "link": "robot/left_hand_finger3_link3",
+   "entity": "robot",
+   "faces": 628,
+   "faces_raw": 3670,
+   "file": "robot"
+  },
+  {
+   "node": "L54",
+   "link": "robot/left_hand_finger3_link4",
+   "entity": "robot",
+   "faces": 1784,
+   "faces_raw": 10410,
+   "file": "robot"
+  },
+  {
+   "node": "L55",
+   "link": "robot/left_hand_finger4_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1068,
+   "file": "robot"
+  },
+  {
+   "node": "L56",
+   "link": "robot/left_hand_finger4_link2",
+   "entity": "robot",
+   "faces": 1022,
+   "faces_raw": 5968,
+   "file": "robot"
+  },
+  {
+   "node": "L57",
+   "link": "robot/left_hand_finger4_link3",
+   "entity": "robot",
+   "faces": 620,
+   "faces_raw": 3622,
+   "file": "robot"
+  },
+  {
+   "node": "L58",
+   "link": "robot/left_hand_finger4_link4",
+   "entity": "robot",
+   "faces": 1760,
+   "faces_raw": 10266,
+   "file": "robot"
+  },
+  {
+   "node": "L59",
+   "link": "robot/left_hand_finger5_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1058,
+   "file": "robot"
+  },
+  {
+   "node": "L60",
+   "link": "robot/left_hand_finger5_link2",
+   "entity": "robot",
+   "faces": 1026,
+   "faces_raw": 5988,
+   "file": "robot"
+  },
+  {
+   "node": "L61",
+   "link": "robot/left_hand_finger5_link3",
+   "entity": "robot",
+   "faces": 628,
+   "faces_raw": 3670,
+   "file": "robot"
+  },
+  {
+   "node": "L62",
+   "link": "robot/left_hand_finger5_link4",
+   "entity": "robot",
+   "faces": 1814,
+   "faces_raw": 10590,
+   "file": "robot"
+  },
+  {
+   "node": "L63",
+   "link": "bead_0/sphere_baselink",
+   "entity": "bead_0",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L64",
+   "link": "bead_1/sphere_baselink",
+   "entity": "bead_1",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L65",
+   "link": "bead_10/sphere_baselink",
+   "entity": "bead_10",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L66",
+   "link": "bead_11/sphere_baselink",
+   "entity": "bead_11",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L67",
+   "link": "bead_12/sphere_baselink",
+   "entity": "bead_12",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L68",
+   "link": "bead_13/sphere_baselink",
+   "entity": "bead_13",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L69",
+   "link": "bead_14/sphere_baselink",
+   "entity": "bead_14",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L70",
+   "link": "bead_15/sphere_baselink",
+   "entity": "bead_15",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L71",
+   "link": "bead_16/sphere_baselink",
+   "entity": "bead_16",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L72",
+   "link": "bead_17/sphere_baselink",
+   "entity": "bead_17",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L73",
+   "link": "bead_18/sphere_baselink",
+   "entity": "bead_18",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L74",
+   "link": "bead_19/sphere_baselink",
+   "entity": "bead_19",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L75",
+   "link": "bead_2/sphere_baselink",
+   "entity": "bead_2",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L76",
+   "link": "bead_20/sphere_baselink",
+   "entity": "bead_20",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L77",
+   "link": "bead_21/sphere_baselink",
+   "entity": "bead_21",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L78",
+   "link": "bead_22/sphere_baselink",
+   "entity": "bead_22",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L79",
+   "link": "bead_23/sphere_baselink",
+   "entity": "bead_23",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L80",
+   "link": "bead_24/sphere_baselink",
+   "entity": "bead_24",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L81",
+   "link": "bead_25/sphere_baselink",
+   "entity": "bead_25",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L82",
+   "link": "bead_26/sphere_baselink",
+   "entity": "bead_26",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L83",
+   "link": "bead_27/sphere_baselink",
+   "entity": "bead_27",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L84",
+   "link": "bead_28/sphere_baselink",
+   "entity": "bead_28",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L85",
+   "link": "bead_29/sphere_baselink",
+   "entity": "bead_29",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L86",
+   "link": "bead_3/sphere_baselink",
+   "entity": "bead_3",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L87",
+   "link": "bead_4/sphere_baselink",
+   "entity": "bead_4",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L88",
+   "link": "bead_5/sphere_baselink",
+   "entity": "bead_5",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L89",
+   "link": "bead_6/sphere_baselink",
+   "entity": "bead_6",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L90",
+   "link": "bead_7/sphere_baselink",
+   "entity": "bead_7",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L91",
+   "link": "bead_8/sphere_baselink",
+   "entity": "bead_8",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L92",
+   "link": "bead_9/sphere_baselink",
+   "entity": "bead_9",
+   "faces": 1280,
+   "faces_raw": 1280,
+   "file": "objects"
+  },
+  {
+   "node": "L93",
+   "link": "bin/bin",
+   "entity": "bin",
+   "faces": 120,
+   "faces_raw": 120,
+   "file": "objects"
+  },
+  {
+   "node": "L94",
+   "link": "digit_0_a/box_baselink",
+   "entity": "digit_0_a",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L95",
+   "link": "digit_0_b/box_baselink",
+   "entity": "digit_0_b",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L96",
+   "link": "digit_0_c/box_baselink",
+   "entity": "digit_0_c",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L97",
+   "link": "digit_0_d/box_baselink",
+   "entity": "digit_0_d",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L98",
+   "link": "digit_0_e/box_baselink",
+   "entity": "digit_0_e",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L99",
+   "link": "digit_0_f/box_baselink",
+   "entity": "digit_0_f",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L100",
+   "link": "digit_0_g/box_baselink",
+   "entity": "digit_0_g",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L101",
+   "link": "digit_1_a/box_baselink",
+   "entity": "digit_1_a",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L102",
+   "link": "digit_1_b/box_baselink",
+   "entity": "digit_1_b",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L103",
+   "link": "digit_1_c/box_baselink",
+   "entity": "digit_1_c",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L104",
+   "link": "digit_1_d/box_baselink",
+   "entity": "digit_1_d",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L105",
+   "link": "digit_1_e/box_baselink",
+   "entity": "digit_1_e",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L106",
+   "link": "digit_1_f/box_baselink",
+   "entity": "digit_1_f",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L107",
+   "link": "digit_1_g/box_baselink",
+   "entity": "digit_1_g",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L108",
+   "link": "digit_2_a/box_baselink",
+   "entity": "digit_2_a",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L109",
+   "link": "digit_2_b/box_baselink",
+   "entity": "digit_2_b",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L110",
+   "link": "digit_2_c/box_baselink",
+   "entity": "digit_2_c",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L111",
+   "link": "digit_2_d/box_baselink",
+   "entity": "digit_2_d",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L112",
+   "link": "digit_2_e/box_baselink",
+   "entity": "digit_2_e",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L113",
+   "link": "digit_2_f/box_baselink",
+   "entity": "digit_2_f",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L114",
+   "link": "digit_2_g/box_baselink",
+   "entity": "digit_2_g",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L115",
+   "link": "digit_3_a/box_baselink",
+   "entity": "digit_3_a",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L116",
+   "link": "digit_3_b/box_baselink",
+   "entity": "digit_3_b",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L117",
+   "link": "digit_3_c/box_baselink",
+   "entity": "digit_3_c",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L118",
+   "link": "digit_3_d/box_baselink",
+   "entity": "digit_3_d",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L119",
+   "link": "digit_3_e/box_baselink",
+   "entity": "digit_3_e",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L120",
+   "link": "digit_3_f/box_baselink",
+   "entity": "digit_3_f",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L121",
+   "link": "digit_3_g/box_baselink",
+   "entity": "digit_3_g",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L122",
+   "link": "scale/box_baselink",
+   "entity": "scale",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L123",
+   "link": "scale_display/box_baselink",
+   "entity": "scale_display",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L124",
+   "link": "scale_platform/box_baselink",
+   "entity": "scale_platform",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L125",
+   "link": "scoop/scoop",
+   "entity": "scoop",
+   "faces": 240,
+   "faces_raw": 240,
+   "file": "objects"
+  },
+  {
+   "node": "L126",
+   "link": "small_bowl/base_link",
+   "entity": "small_bowl",
+   "faces": 3820,
+   "faces_raw": 3820,
+   "file": "objects"
+  },
+  {
+   "node": "L127",
+   "link": "table/table_top",
+   "entity": "table",
+   "faces": 9008,
+   "faces_raw": 9008,
+   "file": "objects"
+  }
+ ],
+ "faces_raw": 681946,
+ "faces": {
+  "robot_real": 117605,
+  "robot_standin": 12866,
+  "objects": 51960
+ },
+ "glb_bytes": {
+  "robot_real": 1980640,
+  "robot_standin": 249092,
+  "objects": 280768
+ },
+ "budget": 160000,
+ "entities": [
+  "robot",
+  "bead_0",
+  "bead_1",
+  "bead_10",
+  "bead_11",
+  "bead_12",
+  "bead_13",
+  "bead_14",
+  "bead_15",
+  "bead_16",
+  "bead_17",
+  "bead_18",
+  "bead_19",
+  "bead_2",
+  "bead_20",
+  "bead_21",
+  "bead_22",
+  "bead_23",
+  "bead_24",
+  "bead_25",
+  "bead_26",
+  "bead_27",
+  "bead_28",
+  "bead_29",
+  "bead_3",
+  "bead_4",
+  "bead_5",
+  "bead_6",
+  "bead_7",
+  "bead_8",
+  "bead_9",
+  "bin",
+  "digit_0_a",
+  "digit_0_b",
+  "digit_0_c",
+  "digit_0_d",
+  "digit_0_e",
+  "digit_0_f",
+  "digit_0_g",
+  "digit_1_a",
+  "digit_1_b",
+  "digit_1_c",
+  "digit_1_d",
+  "digit_1_e",
+  "digit_1_f",
+  "digit_1_g",
+  "digit_2_a",
+  "digit_2_b",
+  "digit_2_c",
+  "digit_2_d",
+  "digit_2_e",
+  "digit_2_f",
+  "digit_2_g",
+  "digit_3_a",
+  "digit_3_b",
+  "digit_3_c",
+  "digit_3_d",
+  "digit_3_e",
+  "digit_3_f",
+  "digit_3_g",
+  "scale",
+  "scale_display",
+  "scale_platform",
+  "scoop",
+  "small_bowl",
+  "table"
+ ],
+ "all_links": {
+  "robot": [
+   "robot/World",
+   "robot/Base_Mount",
+   "robot/Base_R",
+   "robot/Link1_R",
+   "robot/Link2_R",
+   "robot/Link3_R",
+   "robot/Link4_R",
+   "robot/Link5_R",
+   "robot/Link6_R",
+   "robot/Link7_R",
+   "robot/EEF_R",
+   "robot/right_wrist_connector",
+   "robot/right_hand_palm_link",
+   "robot/right_hand_finger1_link1",
+   "robot/right_hand_finger1_link2",
+   "robot/right_hand_finger1_link3",
+   "robot/right_hand_finger1_link4",
+   "robot/right_hand_finger1_tip_link",
+   "robot/right_hand_finger1_link2_softbody",
+   "robot/right_hand_finger2_link1",
+   "robot/right_hand_finger2_link2",
+   "robot/right_hand_finger2_link3",
+   "robot/right_hand_finger2_link4",
+   "robot/right_hand_finger2_tip_link",
+   "robot/right_hand_finger3_link1",
+   "robot/right_hand_finger3_link2",
+   "robot/right_hand_finger3_link3",
+   "robot/right_hand_finger3_link4",
+   "robot/right_hand_finger3_tip_link",
+   "robot/right_hand_finger4_link1",
+   "robot/right_hand_finger4_link2",
+   "robot/right_hand_finger4_link3",
+   "robot/right_hand_finger4_link4",
+   "robot/right_hand_finger4_tip_link",
+   "robot/right_hand_finger5_link1",
+   "robot/right_hand_finger5_link2",
+   "robot/right_hand_finger5_link3",
+   "robot/right_hand_finger5_link4",
+   "robot/right_hand_finger5_tip_link",
+   "robot/wrist_right_camera",
+   "robot/Base_L",
+   "robot/Link1_L",
+   "robot/Link2_L",
+   "robot/Link3_L",
+   "robot/Link4_L",
+   "robot/Link5_L",
+   "robot/Link6_L",
+   "robot/Link7_L",
+   "robot/EEF_L",
+   "robot/left_wrist_connector",
+   "robot/left_hand_palm_link",
+   "robot/left_hand_finger1_link1",
+   "robot/left_hand_finger1_link2",
+   "robot/left_hand_finger1_link3",
+   "robot/left_hand_finger1_link4",
+   "robot/left_hand_finger1_tip_link",
+   "robot/left_hand_finger1_link2_softbody",
+   "robot/left_hand_finger2_link1",
+   "robot/left_hand_finger2_link2",
+   "robot/left_hand_finger2_link3",
+   "robot/left_hand_finger2_link4",
+   "robot/left_hand_finger2_tip_link",
+   "robot/left_hand_finger3_link1",
+   "robot/left_hand_finger3_link2",
+   "robot/left_hand_finger3_link3",
+   "robot/left_hand_finger3_link4",
+   "robot/left_hand_finger3_tip_link",
+   "robot/left_hand_finger4_link1",
+   "robot/left_hand_finger4_link2",
+   "robot/left_hand_finger4_link3",
+   "robot/left_hand_finger4_link4",
+   "robot/left_hand_finger4_tip_link",
+   "robot/left_hand_finger5_link1",
+   "robot/left_hand_finger5_link2",
+   "robot/left_hand_finger5_link3",
+   "robot/left_hand_finger5_link4",
+   "robot/left_hand_finger5_tip_link",
+   "robot/wrist_left_camera",
+   "robot/ego_camera"
+  ],
+  "bead_0": [
+   "bead_0/sphere_baselink"
+  ],
+  "bead_1": [
+   "bead_1/sphere_baselink"
+  ],
+  "bead_10": [
+   "bead_10/sphere_baselink"
+  ],
+  "bead_11": [
+   "bead_11/sphere_baselink"
+  ],
+  "bead_12": [
+   "bead_12/sphere_baselink"
+  ],
+  "bead_13": [
+   "bead_13/sphere_baselink"
+  ],
+  "bead_14": [
+   "bead_14/sphere_baselink"
+  ],
+  "bead_15": [
+   "bead_15/sphere_baselink"
+  ],
+  "bead_16": [
+   "bead_16/sphere_baselink"
+  ],
+  "bead_17": [
+   "bead_17/sphere_baselink"
+  ],
+  "bead_18": [
+   "bead_18/sphere_baselink"
+  ],
+  "bead_19": [
+   "bead_19/sphere_baselink"
+  ],
+  "bead_2": [
+   "bead_2/sphere_baselink"
+  ],
+  "bead_20": [
+   "bead_20/sphere_baselink"
+  ],
+  "bead_21": [
+   "bead_21/sphere_baselink"
+  ],
+  "bead_22": [
+   "bead_22/sphere_baselink"
+  ],
+  "bead_23": [
+   "bead_23/sphere_baselink"
+  ],
+  "bead_24": [
+   "bead_24/sphere_baselink"
+  ],
+  "bead_25": [
+   "bead_25/sphere_baselink"
+  ],
+  "bead_26": [
+   "bead_26/sphere_baselink"
+  ],
+  "bead_27": [
+   "bead_27/sphere_baselink"
+  ],
+  "bead_28": [
+   "bead_28/sphere_baselink"
+  ],
+  "bead_29": [
+   "bead_29/sphere_baselink"
+  ],
+  "bead_3": [
+   "bead_3/sphere_baselink"
+  ],
+  "bead_4": [
+   "bead_4/sphere_baselink"
+  ],
+  "bead_5": [
+   "bead_5/sphere_baselink"
+  ],
+  "bead_6": [
+   "bead_6/sphere_baselink"
+  ],
+  "bead_7": [
+   "bead_7/sphere_baselink"
+  ],
+  "bead_8": [
+   "bead_8/sphere_baselink"
+  ],
+  "bead_9": [
+   "bead_9/sphere_baselink"
+  ],
+  "bin": [
+   "bin/bin"
+  ],
+  "digit_0_a": [
+   "digit_0_a/box_baselink"
+  ],
+  "digit_0_b": [
+   "digit_0_b/box_baselink"
+  ],
+  "digit_0_c": [
+   "digit_0_c/box_baselink"
+  ],
+  "digit_0_d": [
+   "digit_0_d/box_baselink"
+  ],
+  "digit_0_e": [
+   "digit_0_e/box_baselink"
+  ],
+  "digit_0_f": [
+   "digit_0_f/box_baselink"
+  ],
+  "digit_0_g": [
+   "digit_0_g/box_baselink"
+  ],
+  "digit_1_a": [
+   "digit_1_a/box_baselink"
+  ],
+  "digit_1_b": [
+   "digit_1_b/box_baselink"
+  ],
+  "digit_1_c": [
+   "digit_1_c/box_baselink"
+  ],
+  "digit_1_d": [
+   "digit_1_d/box_baselink"
+  ],
+  "digit_1_e": [
+   "digit_1_e/box_baselink"
+  ],
+  "digit_1_f": [
+   "digit_1_f/box_baselink"
+  ],
+  "digit_1_g": [
+   "digit_1_g/box_baselink"
+  ],
+  "digit_2_a": [
+   "digit_2_a/box_baselink"
+  ],
+  "digit_2_b": [
+   "digit_2_b/box_baselink"
+  ],
+  "digit_2_c": [
+   "digit_2_c/box_baselink"
+  ],
+  "digit_2_d": [
+   "digit_2_d/box_baselink"
+  ],
+  "digit_2_e": [
+   "digit_2_e/box_baselink"
+  ],
+  "digit_2_f": [
+   "digit_2_f/box_baselink"
+  ],
+  "digit_2_g": [
+   "digit_2_g/box_baselink"
+  ],
+  "digit_3_a": [
+   "digit_3_a/box_baselink"
+  ],
+  "digit_3_b": [
+   "digit_3_b/box_baselink"
+  ],
+  "digit_3_c": [
+   "digit_3_c/box_baselink"
+  ],
+  "digit_3_d": [
+   "digit_3_d/box_baselink"
+  ],
+  "digit_3_e": [
+   "digit_3_e/box_baselink"
+  ],
+  "digit_3_f": [
+   "digit_3_f/box_baselink"
+  ],
+  "digit_3_g": [
+   "digit_3_g/box_baselink"
+  ],
+  "scale": [
+   "scale/box_baselink"
+  ],
+  "scale_display": [
+   "scale_display/box_baselink"
+  ],
+  "scale_platform": [
+   "scale_platform/box_baselink"
+  ],
+  "scoop": [
+   "scoop/scoop"
+  ],
+  "small_bowl": [
+   "small_bowl/base_link"
+  ],
+  "table": [
+   "table/table_top"
+  ]
+ }
+}

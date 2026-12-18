@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies</title>
+<meta name="description" content="A coding agent writes a success check, then a program that passes it; the verified program teaches a visuomotor policy for two five-finger hands. No teleoperated demonstrations.">
+<meta name="theme-color" content="#f1f3f6">
+<meta property="og:title" content="DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies">
+<meta property="og:description" content="A coding agent writes a success check, then a program that passes it; the verified program teaches a visuomotor policy for two five-finger hands. No teleoperated demonstrations.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies">
+<meta name="citation_author" content="Junyi Cao">
+<meta name="citation_author" content="Sikai Li">
+<meta name="citation_author" content="Jaehoon Choi">
+<meta name="citation_author" content="Sanghyun Son">
+<meta name="citation_author" content="Zu Wang">
+<meta name="citation_author" content="Zhenjia Xu">
+<meta name="citation_author" content="Tsun-Hsuan Wang">
+<meta name="citation_author" content="Yufei Wang">
+<meta name="citation_author" content="Yi-Ling Qiao">
+<meta name="citation_author" content="Mingyu Ding">
+<meta name="citation_author" content="Chuang Gan">
+<meta name="citation_publication_date" content="2026">
+<link rel="canonical" href="https://dextutor.github.io/">
+<meta property="og:url" content="https://dextutor.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="favicon-16.png" sizes="16x16">
+<link rel="icon" type="image/png" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="media/hero/juggle.jpg" as="image" fetchpriority="high">
+<script>window.dtSeen=(function(){try{return!/[?&]intro\b/.test(location.search);}catch(e){return true;}})();try{if(!window.dtSeen&&!/[?&]nointro\b/.test(location.search))document.write('<link rel="preload" href="media/intro.jpg" as="image" fetchpriority="high">');}catch(e){}</script>
+<link rel="preload" href="fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{if(!window.dtSeen&&!/[?&]nointro\b/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-on');}catch(e){}</script>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="intro" id="intro" data-preload="{&quot;items&quot;:[[&quot;fonts/inter-greek-400-normal.woff2&quot;,7776,&quot;fonts&quot;],[&quot;fonts/inter-latin-400-normal.woff2&quot;,23664,&quot;fonts&quot;],[&quot;fonts/inter-latin-500-normal.woff2&quot;,24272,&quot;fonts&quot;],[&quot;fonts/inter-latin-600-normal.woff2&quot;,24452,&quot;fonts&quot;],[&quot;fonts/inter-latin-700-normal.woff2&quot;,24356,&quot;fonts&quot;],[&quot;fonts/inter-latin-800-normal.woff2&quot;,24400,&quot;fonts&quot;],[&quot;fonts/jetbrains-mono-latin-400-normal.woff2&quot;,21168,&quot;fonts&quot;],[&quot;fonts/jetbrains-mono-latin-500-normal.woff2&quot;,21832,&quot;fonts&quot;],[&quot;fonts/jetbrains-mono-latin-700-normal.woff2&quot;,21908,&quot;fonts&quot;],[&quot;fonts/source-serif-4-latin-400-italic.woff2&quot;,20092,&quot;fonts&quot;],[&quot;fonts/source-serif-4-latin-400-normal.woff2&quot;,20088,&quot;fonts&quot;],[&quot;fonts/source-serif-4-latin-600-italic.woff2&quot;,21588,&quot;fonts&quot;],[&quot;fonts/source-serif-4-latin-600-normal.woff2&quot;,21532,&quot;fonts&quot;],[&quot;media/hero/juggle.jpg&quot;,149060,&quot;the opening clip&quot;],[&quot;media/hero/coin-flip.jpg&quot;,148119,&quot;the other opening clips&quot;],[&quot;media/hero/multiplying-balls.jpg&quot;,77459,&quot;the other opening clips&quot;],[&quot;media/hero/coin-roll.jpg&quot;,131207,&quot;the other opening clips&quot;],[&quot;media/hero/overhand-knot.jpg&quot;,160410,&quot;the other opening clips&quot;],[&quot;media/hero/lunchbox.jpg&quot;,169710,&quot;the other opening clips&quot;],[&quot;media/hero/pen-spin.jpg&quot;,227948,&quot;the other opening clips&quot;],[&quot;media/hero/two-pens.jpg&quot;,183440,&quot;the other opening clips&quot;],[&quot;media/show/juggle.jpg&quot;,29546,&quot;the skills&quot;],[&quot;media/show/juggle.mp4&quot;,637711,&quot;the skills&quot;],[&quot;media/show/coin-flip.jpg&quot;,29757,&quot;the skills&quot;],[&quot;media/show/coin-flip.mp4&quot;,338750,&quot;the skills&quot;],[&quot;media/show/ball-toss.jpg&quot;,30671,&quot;the skills&quot;],[&quot;media/show/ball-toss.mp4&quot;,356062,&quot;the skills&quot;],[&quot;media/show/multiplying-balls.jpg&quot;,18401,&quot;the skills&quot;],[&quot;media/show/multiplying-balls.mp4&quot;,366296,&quot;the skills&quot;],[&quot;media/show/coin-roll.jpg&quot;,22791,&quot;the skills&quot;],[&quot;media/show/coin-roll.mp4&quot;,240729,&quot;the skills&quot;],[&quot;media/show/pen-spin.jpg&quot;,21539,&quot;the skills&quot;],[&quot;media/show/pen-spin.mp4&quot;,505251,&quot;the skills&quot;],[&quot;media/show/burr-puzzle.jpg&quot;,34301,&quot;the skills&quot;],[&quot;media/show/burr-puzzle.mp4&quot;,578789,&quot;the skills&quot;],[&quot;media/show/test-tube.jpg&quot;,39377,&quot;the skills&quot;],[&quot;media/show/test-tube.mp4&quot;,425245,&quot;the skills&quot;],[&quot;media/show/light-bulb.jpg&quot;,33083,&quot;the skills&quot;],[&quot;media/show/light-bulb.mp4&quot;,840855,&quot;the skills&quot;],[&quot;media/show/flashlight.jpg&quot;,40932,&quot;the skills&quot;],[&quot;media/show/flashlight.mp4&quot;,1096046,&quot;the skills&quot;],[&quot;media/show/lunchbox.jpg&quot;,62099,&quot;the skills&quot;],[&quot;media/show/lunchbox.mp4&quot;,1145796,&quot;the skills&quot;],[&quot;media/show/sharpen-knife.jpg&quot;,34037,&quot;the skills&quot;],[&quot;media/show/sharpen-knife.mp4&quot;,511692,&quot;the skills&quot;],[&quot;media/show/keyboard-typing.jpg&quot;,25838,&quot;the skills&quot;],[&quot;media/show/keyboard-typing.mp4&quot;,417673,&quot;the skills&quot;],[&quot;media/show/toy-airplane.jpg&quot;,33790,&quot;the skills&quot;],[&quot;media/show/toy-airplane.mp4&quot;,978305,&quot;the skills&quot;],[&quot;media/show/table-bussing.jpg&quot;,68593,&quot;the skills&quot;],[&quot;media/show/table-bussing.mp4&quot;,3081642,&quot;the skills&quot;],[&quot;media/show/overhand-knot.jpg&quot;,26780,&quot;the skills&quot;],[&quot;media/show/overhand-knot.mp4&quot;,622541,&quot;the skills&quot;],[&quot;media/show/sport-stack.jpg&quot;,35906,&quot;the skills&quot;],[&quot;media/show/sport-stack.mp4&quot;,435571,&quot;the skills&quot;],[&quot;media/show/make-toast.jpg&quot;,37271,&quot;the skills&quot;],[&quot;media/show/make-toast.mp4&quot;,456975,&quot;the skills&quot;],[&quot;media/wall/juggle.jpg&quot;,18508,&quot;the task gallery&quot;],[&quot;media/wall/coin-flip.jpg&quot;,18967,&quot;the task gallery&quot;],[&quot;media/wall/ball-toss.jpg&quot;,19106,&quot;the task gallery&quot;],[&quot;media/wall/multiplying-balls.jpg&quot;,12544,&quot;the task gallery&quot;],[&quot;media/wall/coin-roll.jpg&quot;,15865,&quot;the task gallery&quot;],[&quot;media/wall/pen-spin.jpg&quot;,13987,&quot;the task gallery&quot;],[&quot;media/wall/burr-puzzle.jpg&quot;,21628,&quot;the task gallery&quot;],[&quot;media/wall/test-tube.jpg&quot;,24108,&quot;the task gallery&quot;],[&quot;media/wall/weigh-50g.jpg&quot;,24752,&quot;the task gallery&quot;],[&quot;media/wall/light-bulb.jpg&quot;,20453,&quot;the task gallery&quot;],[&quot;media/wall/flashlight.jpg&quot;,24559,&quot;the task gallery&quot;],[&quot;media/wall/lunchbox.jpg&quot;,21206,&quot;the task gallery&quot;],[&quot;media/wall/sharpen-knife.jpg&quot;,19893,&quot;the task gallery&quot;],[&quot;media/wall/chopsticks.jpg&quot;,19636,&quot;the task gallery&quot;],[&quot;media/wall/two-pens.jpg&quot;,16159,&quot;the task gallery&quot;],[&quot;media/wall/keyboard-typing.jpg&quot;,16592,&quot;the task gallery&quot;],[&quot;media/wall/toy-airplane.jpg&quot;,21245,&quot;the task gallery&quot;],[&quot;media/wall/table-bussing.jpg&quot;,24000,&quot;the task gallery&quot;],[&quot;media/wall/cow-hitch.jpg&quot;,22176,&quot;the task gallery&quot;],[&quot;media/wall/sport-stack.jpg&quot;,22666,&quot;the task gallery&quot;],[&quot;media/wall/make-toast.jpg&quot;,23740,&quot;the task gallery&quot;],[&quot;media/wall/juggle.jpg&quot;,18508,&quot;the task gallery&quot;],[&quot;media/wall/coin-flip.jpg&quot;,18967,&quot;the task gallery&quot;],[&quot;media/wall/ball-toss.jpg&quot;,19106,&quot;the task gallery&quot;],[&quot;media/wall/multiplying-balls.jpg&quot;,12544,&quot;the task gallery&quot;],[&quot;media/wall/coin-roll.jpg&quot;,15865,&quot;the task gallery&quot;],[&quot;media/wall/pen-spin.jpg&quot;,13987,&quot;the task gallery&quot;],[&quot;media/wall/burr-puzzle.jpg&quot;,21628,&quot;the task gallery&quot;],[&quot;media/wall/test-tube.jpg&quot;,24108,&quot;the task gallery&quot;],[&quot;media/wall/weigh-50g.jpg&quot;,24752,&quot;the task gallery&quot;],[&quot;media/wall/light-bulb.jpg&quot;,20453,&quot;the task gallery&quot;],[&quot;media/wall/flashlight.jpg&quot;,24559,&quot;the task gallery&quot;],[&quot;media/wall/lunchbox.jpg&quot;,21206,&quot;the task gallery&quot;],[&quot;media/wall/sharpen-knife.jpg&quot;,19893,&quot;the task gallery&quot;],[&quot;media/wall/chopsticks.jpg&quot;,19636,&quot;the task gallery&quot;],[&quot;media/wall/two-pens.jpg&quot;,16159,&quot;the task gallery&quot;],[&quot;media/wall/keyboard-typing.jpg&quot;,16592,&quot;the task gallery&quot;],[&quot;media/wall/toy-airplane.jpg&quot;,21245,&quot;the task gallery&quot;],[&quot;media/wall/table-bussing.jpg&quot;,24000,&quot;the task gallery&quot;],[&quot;media/wall/cow-hitch.jpg&quot;,22176,&quot;the task gallery&quot;],[&quot;media/wall/sport-stack.jpg&quot;,22666,&quot;the task gallery&quot;],[&quot;media/wall/make-toast.jpg&quot;,23740,&quot;the task gallery&quot;],[&quot;media/wall/attach-toy-brick.jpg&quot;,18973,&quot;the task gallery&quot;],[&quot;media/wall/conveyor-box-tray.jpg&quot;,20083,&quot;the task gallery&quot;],[&quot;media/wall/flip-book.jpg&quot;,18687,&quot;the task gallery&quot;],[&quot;media/wall/iron-felt-square.jpg&quot;,18922,&quot;the task gallery&quot;],[&quot;media/wall/jar-lid.jpg&quot;,19745,&quot;the task gallery&quot;],[&quot;media/wall/marker-to-blue-holder.jpg&quot;,19099,&quot;the task gallery&quot;],[&quot;media/wall/open-drawer-15cm.jpg&quot;,18474,&quot;the task gallery&quot;],[&quot;media/wall/open-fridge.jpg&quot;,17992,&quot;the task gallery&quot;],[&quot;media/wall/overlay-placemat-flat.jpg&quot;,19374,&quot;the task gallery&quot;],[&quot;media/wall/pass-spoon-hands.jpg&quot;,19233,&quot;the task gallery&quot;],[&quot;media/wall/pour-bolts-mug-bowl.jpg&quot;,20467,&quot;the task gallery&quot;],[&quot;media/wall/pour-bricks-cup-basket.jpg&quot;,21009,&quot;the task gallery&quot;],[&quot;media/wall/pour-lego-bowl.jpg&quot;,19893,&quot;the task gallery&quot;],[&quot;media/wall/pour-nuts-mixing-bowl-bin.jpg&quot;,20133,&quot;the task gallery&quot;],[&quot;media/wall/pour-strawberries-basket-bowl.jpg&quot;,20692,&quot;the task gallery&quot;],[&quot;media/wall/press-button-repeat.jpg&quot;,18594,&quot;the task gallery&quot;],[&quot;media/wall/put-pot-lid.jpg&quot;,20172,&quot;the task gallery&quot;],[&quot;media/wall/putt-golf-ball.jpg&quot;,18842,&quot;the task gallery&quot;],[&quot;media/wall/shake-bottle.jpg&quot;,19740,&quot;the task gallery&quot;],[&quot;media/wall/spray-mirror.jpg&quot;,12619,&quot;the task gallery&quot;],[&quot;media/wall/unroll-bamboo-mat.jpg&quot;,19180,&quot;the task gallery&quot;],[&quot;media/wall/insert-toothpaste-holder.jpg&quot;,18577,&quot;the task gallery&quot;],[&quot;media/wall/throw-ball-basket.jpg&quot;,18874,&quot;the task gallery&quot;],[&quot;media/wall/pick-toy-pony-basket.jpg&quot;,18929,&quot;the task gallery&quot;],[&quot;media/wall/tamp-coffee.jpg&quot;,19855,&quot;the task gallery&quot;],[&quot;media/wall/restack-coasters.jpg&quot;,18676,&quot;the task gallery&quot;],[&quot;media/wall/open-container.jpg&quot;,19462,&quot;the task gallery&quot;],[&quot;media/wall/catch-ball-ramp.jpg&quot;,18796,&quot;the task gallery&quot;],[&quot;media/wall/drop-ball-bucket.jpg&quot;,18667,&quot;the task gallery&quot;],[&quot;media/wall/peel-sticker-box.jpg&quot;,18685,&quot;the task gallery&quot;],[&quot;media/wall/cucumber-to-saucer.jpg&quot;,19904,&quot;the task gallery&quot;],[&quot;media/wall/dip-strawberry-chocolate.jpg&quot;,19505,&quot;the task gallery&quot;],[&quot;media/wall/pour-resistors-cup-bowl.jpg&quot;,20128,&quot;the task gallery&quot;],[&quot;media/wall/stamp-notepad.jpg&quot;,18631,&quot;the task gallery&quot;],[&quot;media/wall/solder-resistor.jpg&quot;,18808,&quot;the task gallery&quot;],[&quot;media/wall/cover-pan-lid.jpg&quot;,19951,&quot;the task gallery&quot;],[&quot;media/wall/hat-on-bust.jpg&quot;,18001,&quot;the task gallery&quot;],[&quot;media/wall/turn-on-desk-lamp.jpg&quot;,19329,&quot;the task gallery&quot;],[&quot;media/wall/turn-mug-handle-right.jpg&quot;,19659,&quot;the task gallery&quot;],[&quot;media/wall/mug-grasp-full-hand-top.jpg&quot;,19634,&quot;the task gallery&quot;],[&quot;media/wall/clothespin-bowl-rim.jpg&quot;,18789,&quot;the task gallery&quot;],[&quot;media/wall/spoon-out-of-mug.jpg&quot;,20148,&quot;the task gallery&quot;],[&quot;media/wall/pour-bricks-bowl-toy-bin.jpg&quot;,20699,&quot;the task gallery&quot;],[&quot;media/wall/blocks-into-toy-bin.jpg&quot;,19136,&quot;the task gallery&quot;],[&quot;media/wall/mark-board-center-pencil.jpg&quot;,18568,&quot;the task gallery&quot;],[&quot;media/wall/polish-metal-plate.jpg&quot;,18563,&quot;the task gallery&quot;],[&quot;media/wall/screw-nut-bolt.jpg&quot;,18636,&quot;the task gallery&quot;],[&quot;media/wall/fold-card-closed.jpg&quot;,18440,&quot;the task gallery&quot;],[&quot;media/wall/loosen-f-clamp.jpg&quot;,18512,&quot;the task gallery&quot;],[&quot;media/wall/remove-pot-lid.jpg&quot;,20109,&quot;the task gallery&quot;],[&quot;media/wall/scroll-mouse-wheel.jpg&quot;,18426,&quot;the task gallery&quot;],[&quot;media/wall/paint-from-palette.jpg&quot;,20074,&quot;the task gallery&quot;],[&quot;media/wall/insert-book-holder.jpg&quot;,19601,&quot;the task gallery&quot;],[&quot;media/wall/lift-mug-15cm-hold.jpg&quot;,19464,&quot;the task gallery&quot;],[&quot;media/wall/marble-from-plate.jpg&quot;,19689,&quot;the task gallery&quot;],[&quot;media/wall/draw-book-pencil.jpg&quot;,18553,&quot;the task gallery&quot;],[&quot;media/film_poster.jpg&quot;,78046,&quot;the film&quot;]],&quot;hero&quot;:{&quot;big&quot;:[&quot;media/hero/juggle.mp4&quot;,4644496,&quot;the opening clip&quot;],&quot;small&quot;:[&quot;media/full/juggle.mp4&quot;,2494720,&quot;the opening clip&quot;]},&quot;intro_dur&quot;:4.6,&quot;intro_anim&quot;:[&quot;media/intro.avif&quot;,&quot;media/intro.webp&quot;]}" role="dialog" aria-modal="true" aria-label="Loading DexTutor">
+  <div class="intro-top">
+    <span class="intro-brand"><span class="mark" aria-hidden="true"></span>DexTutor</span>
+    <button class="intro-skip" id="introSkip" type="button">Skip intro <span aria-hidden="true">→</span></button>
+  </div>
+  <div class="intro-stage">
+    <div class="intro-media">
+      <video id="introVid" muted playsinline preload="auto" disablepictureinpicture></video>
+      <button class="intro-play" id="introPlay" type="button" aria-label="Play the intro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></button>
+      <div class="ib ib-robot" id="ibRobot"><span>Robot</span><b>I'm stuck.</b></div>
+      <div class="ib ib-tutor" id="ibTutor"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></i><div><span>DexTutor</span><b id="ibSay"></b></div></div>
+      <span class="intro-tag">simulation</span>
+    </div>
+    <p class="intro-title" aria-hidden="true"><span>DexTutor</span>Coding agents are scalable teachers for dexterous visuomotor policies.</p>
+    <div class="intro-bar">
+      <div class="intro-track"><i id="introFill"></i></div>
+      <div class="intro-meta"><span id="introStatus">Loading DexTutor</span><span id="introPct">0%</span></div>
+    </div>
+  </div>
+</div>
+<script>(function(){if(!document.documentElement.classList.contains('intro-on'))return;var v=document.getElementById('introVid');v.poster='media/intro.jpg';v.src='media/intro.mp4';var p=v.play();if(p&&p.catch)p.catch(function(){});})();</script>
+
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="DexTutor, top of page">
+    <span>DexTutor</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#skills">Skills</a><a href="#method">Method</a><a href="#demo">Demo</a><a href="#results">Results</a><a href="#real">Real robot</a><a href="#tasks">Tasks</a>
+  </nav>
+  
+</header>
+
+<main id="top">
+
+<section class="hero" id="stage" aria-label="DexTutor: agent-written programs, replayed in simulation">
+  <div class="stage-media" aria-hidden="true" style="background-image:url(media/hero/juggle.jpg)">
+    <video id="stageA" muted playsinline preload="none"></video>
+    <video id="stageB" muted playsinline preload="none"></video>
+    <div class="stage-shade"></div>
+  </div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="kicker">DexTutor</p>
+      <h1>Coding agents are scalable teachers for dexterous visuomotor policies.</h1>
+      <p class="authors"><span class="author"><a href="https://xjay18.github.io/" target="_blank" rel="noopener">Junyi Cao</a><sup>1,2,*</sup></span>, <span class="author"><a href="https://skevinci.github.io/" target="_blank" rel="noopener">Sikai Li</a><sup>2,3,*</sup></span>, <span class="author"><a href="https://jh-choi.github.io/" target="_blank" rel="noopener">Jaehoon Choi</a><sup>2</sup></span>, <span class="author"><a href="https://sanghyun.phd.sh/" target="_blank" rel="noopener">Sanghyun Son</a><sup>2</sup></span>, <span class="author"><a href="https://zuwang95.github.io/" target="_blank" rel="noopener">Zu Wang</a><sup>2</sup></span>, <span class="author"><a href="https://zhenjiaxu.com/" target="_blank" rel="noopener">Zhenjia Xu</a><sup>2</sup></span>, <span class="author"><a href="https://zswang666.github.io/" target="_blank" rel="noopener">Tsun-Hsuan Wang</a><sup>2</sup></span>, <span class="author">Yufei Wang<sup>2</sup></span>, <span class="author"><a href="https://ylqiao.net/" target="_blank" rel="noopener">Yi-Ling Qiao</a><sup>2</sup></span>, <span class="author"><a href="https://dingmyu.github.io/" target="_blank" rel="noopener">Mingyu Ding</a><sup>3</sup></span>, <span class="author"><a href="https://people.csail.mit.edu/ganchuang/" target="_blank" rel="noopener">Chuang Gan</a><sup>1</sup></span></p><p class="affs"><span><sup>1</sup>University of Massachusetts Amherst</span><span><sup>2</sup>Genesis AI</span><span><sup>3</sup>University of North Carolina at Chapel Hill</span><span class="note">* Equal contribution</span></p>
+    </div>
+
+    <div class="prompt" id="prompt">
+      <div class="prompt-head">
+        <span class="mark" aria-hidden="true"></span>
+        <span>DexTutor</span><span class="online">agent online</span>
+      </div>
+      <p class="prompt-q">What should the robot learn?</p>
+      <p class="prompt-in" aria-live="polite"><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+      <ol class="steps" id="steps">
+        <li data-step="check">Check written and frozen</li>
+        <li data-step="solve">Program passes the check</li>
+        <li data-step="play">Teacher rollout</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="hero-foot">
+    <div class="chips" id="chips" role="tablist" aria-label="Pick a task"></div>
+  </div>
+</section>
+
+<section class="band" id="tldr">
+  <div class="col reveal">
+    <p class="kicker">TL;DR</p>
+    <p class="lede"><b>DexTutor uses coding agents as verifiable teachers</b> for visuomotor policies on two five-finger
+      hands. From a one-sentence goal, agents build the simulation scene, write a success check before any solution
+      exists, then write a program that passes it. <b>The program and its check then supervise the student
+      policy</b>: the program provides the demonstrations, the check grades the student and can serve as its RL reward,
+      and with reinforcement learning the student often surpasses&nbsp;its&nbsp;teacher.</p>
+  </div>
+  <div class="wide points four reveal">
+    <div class="point"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11m0-6.5V4a1.5 1.5 0 0 1 3 0v7m0-5.5a1.5 1.5 0 0 1 3 0V12m0-3.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1.5a6 6 0 0 1-4.6-2.2L4 15.5a1.6 1.6 0 0 1 2.4-2.1L8 15"/></svg></span><h3>Skills beyond teleoperation</h3>
+      <p>Programs work from exact contacts, forces and geometry, so they reach skills that are <b>hard to
+        teleoperate</b>: pens, coins, juggling, two hands at once.</p></div>
+    <div class="point"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><h3>Success, defined before solving</h3>
+      <p>An agent writes the success check and <b>freezes it before any solution exists</b>. The same check filters
+        the data, grades the student and can pay the RL reward.</p></div>
+    <div class="point"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-7"/></svg></span><h3>Scale without operators</h3>
+      <p>Agents build the scenes, write the expert programs and replay them on every layout they solve. More
+        <b>verified demonstrations cost simulation</b>, not operator time.</p></div>
+    <div class="point"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8" y="3" width="13" height="8.5" rx="1.2"/><circle cx="4.6" cy="8" r="2"/><path d="M1.8 21v-5.2a2.8 2.8 0 0 1 5.6 0V21 M6.6 13.2l3.6-3.4"/><circle cx="12.6" cy="16.6" r="1.6"/><circle cx="18.2" cy="16.6" r="1.6"/><path d="M10 21.5a2.6 2.6 0 0 1 5.2 0 M15.6 21.5a2.6 2.6 0 0 1 5.2 0"/></svg></span><h3>Students that catch up with their teachers, and often pass them</h3>
+      <p>A visuomotor policy learns from the demonstrations, then <b>reinforcement learning brings it level with</b>
+        the program that taught it, and often past it.</p></div>
+  </div>
+  <div class="wide stats reveal" id="stats">
+    <div class="stat"><p class="num"><span data-count="150">150</span><small>+</small></p>
+      <p class="lab">tasks solved by agent programs. On the 66 generated tasks teleoperators also tried: agents 58, teleoperators 40.</p></div>
+    <div class="stat"><p class="num"><small>κ </small><span data-count="0.72" data-dec="2">0.72</span></p>
+      <p class="lab">agreement between agent-written checks and human labels. Two humans: 0.75.</p></div>
+    <div class="stat"><p class="num"><span data-count="44">44</span><small>% fewer</small></p>
+      <p class="lab">RL steps to reach 90% success, starting from agent demonstrations instead of teleoperated ones.</p></div>
+    <div class="stat"><p class="num"><span data-count="62">62</span><small> → </small><span data-count="97">97</span><small>%</small></p>
+      <p class="lab">student success climbs with RL, averaged over four pilot tasks.</p></div>
+  </div>
+  <div class="col reveal">
+    <p class="vision">As coding agents improve, the skills they can teach should improve with them.</p>
+  </div>
+</section>
+
+<section id="film" class="band"><div class="wide reveal"><p class="kicker">Video</p><h2>The full video.</h2><div class="film"><video controls muted playsinline preload="none" poster="media/film_poster.jpg" data-src="media/film_preview.mp4"></video></div></div></section>
+
+<section class="band" id="skills"><div class="col reveal"><p class="kicker">Skills</p><h2>What the teachers can do.</h2><p>Every clip is a teacher program in simulation that passes its task's check, <b>from the first touch to the finished result</b>. Long tasks are sped up, and each clip says by how much. Click a clip to watch it larger.</p></div><div class="wide skills"><div class="bento reveal" data-n="3"><div class="bt bt-head"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg></span><h3>Dynamic</h3><p>Objects in flight: throws and catches timed to the frame.</p><span class="bt-n">3 tasks</span></div><figure class="bt bt-big" data-full="media/full/juggle.mp4" data-title="Juggle three balls, then hold all three" data-tag="sim · 3× → 1× → 0.25×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Juggle three balls, then hold all three"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/juggle.mp4" poster="media/show/juggle.jpg"></video><span class="bt-cap">Juggle three balls, then hold all three</span></button></figure><figure class="bt bt-sm" data-full="media/full/coin-flip.mp4" data-title="Flick a coin up and catch it in the same hand" data-tag="sim · 0.25× → 0.05× → 1×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Flick a coin up and catch it in the same hand"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/coin-flip.mp4" poster="media/show/coin-flip.jpg"></video><span class="bt-cap">Flick a coin up and catch it in the same hand</span></button></figure><figure class="bt bt-sm" data-full="media/full/ball-toss.mp4" data-title="Toss a ball across and catch it with the other hand" data-tag="sim · 3× → 0.25× → 3×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Toss a ball across and catch it with the other hand"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/ball-toss.mp4" poster="media/show/ball-toss.jpg"></video><span class="bt-cap">Toss a ball across and catch it with the other hand</span></button></figure></div><div class="bento reveal flip" data-n="3"><div class="bt bt-head"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11m0-6.5V4a1.5 1.5 0 0 1 3 0v7m0-5.5a1.5 1.5 0 0 1 3 0V12m0-3.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1.5a6 6 0 0 1-4.6-2.2L4 15.5a1.6 1.6 0 0 1 2.4-2.1L8 15"/></svg></span><h3>In-hand</h3><p>The fingers move the object without putting it down.</p><span class="bt-n">3 tasks</span></div><figure class="bt bt-big" data-full="media/full/multiplying-balls.mp4" data-title="Multiplying balls: one ball becomes two, then one again" data-tag="sim · 1× → 0.03× → 3×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Multiplying balls: one ball becomes two, then one again"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/multiplying-balls.mp4" poster="media/show/multiplying-balls.jpg"></video><span class="bt-cap">Multiplying balls: one ball becomes two, then one again</span></button></figure><figure class="bt bt-sm" data-full="media/full/coin-roll.mp4" data-title="Roll a coin across the knuckles" data-tag="sim · 1×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Roll a coin across the knuckles"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/coin-roll.mp4" poster="media/show/coin-roll.jpg"></video><span class="bt-cap">Roll a coin across the knuckles</span></button></figure><figure class="bt bt-sm" data-full="media/full/pen-spin.mp4" data-title="Spin a pen end over end with the fingers of one hand" data-tag="sim · 5×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Spin a pen end over end with the fingers of one hand"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/pen-spin.mp4" poster="media/show/pen-spin.jpg"></video><span class="bt-cap">Spin a pen end over end with the fingers of one hand</span></button></figure></div><div class="bento reveal" data-n="4"><div class="bt bt-head"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5 M12 12v9"/></svg></span><h3>Precision</h3><p>Interlocking pieces, a tube into a narrow hole, a bulb screwed home in its socket, batteries loaded the right way round.</p><span class="bt-n">4 tasks</span></div><figure class="bt bt-big" data-full="media/full/burr-puzzle.mp4" data-title="Assemble a three-piece burr puzzle in mid-air" data-tag="sim · 6–36×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Assemble a three-piece burr puzzle in mid-air"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/burr-puzzle.mp4" poster="media/show/burr-puzzle.jpg"></video><span class="bt-cap">Assemble a three-piece burr puzzle in mid-air</span></button></figure><figure class="bt bt-sm" data-full="media/full/test-tube.mp4" data-title="Move a test tube to another hole in the rack" data-tag="sim · 1×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Move a test tube to another hole in the rack"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/test-tube.mp4" poster="media/show/test-tube.jpg"></video><span class="bt-cap">Move a test tube to another hole in the rack</span></button></figure><figure class="bt bt-sm" data-full="media/full/light-bulb.mp4" data-title="Screw a light bulb into its socket" data-tag="sim · 2–30×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Screw a light bulb into its socket"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/light-bulb.mp4" poster="media/show/light-bulb.jpg"></video><span class="bt-cap">Screw a light bulb into its socket</span></button></figure><figure class="bt bt-sm" data-full="media/full/flashlight.mp4" data-title="Load batteries into a flashlight and switch it on" data-tag="sim · 1–12×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Load batteries into a flashlight and switch it on"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/flashlight.mp4" poster="media/show/flashlight.jpg"></video><span class="bt-cap">Load batteries into a flashlight and switch it on</span></button></figure></div><div class="bento reveal flip" data-n="4"><div class="bt bt-head"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg></span><h3>Tool use</h3><p>The fingers work through an object: chopsticks and a spatula, a keyboard, a screwdriver, a knife.</p><span class="bt-n">4 tasks</span></div><figure class="bt bt-big" data-full="media/full/lunchbox.mp4" data-title="Pack a lunchbox with a spatula and chopsticks" data-tag="sim · 3–14×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Pack a lunchbox with a spatula and chopsticks"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/lunchbox.mp4" poster="media/show/lunchbox.jpg"></video><span class="bt-cap">Pack a lunchbox with a spatula and chopsticks</span></button></figure><figure class="bt bt-sm" data-full="media/full/sharpen-knife.mp4" data-title="Sharpen a knife on a whetstone" data-tag="sim · 3×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Sharpen a knife on a whetstone"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/sharpen-knife.mp4" poster="media/show/sharpen-knife.jpg"></video><span class="bt-cap">Sharpen a knife on a whetstone</span></button></figure><figure class="bt bt-sm" data-full="media/full/keyboard-typing.mp4" data-title="Type the paper&#x27;s title on a keyboard" data-tag="sim · 2×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Type the paper&#x27;s title on a keyboard"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/keyboard-typing.mp4" poster="media/show/keyboard-typing.jpg"></video><span class="bt-cap">Type the paper&#x27;s title on a keyboard</span></button></figure><figure class="bt bt-sm" data-full="media/full/toy-airplane.mp4" data-title="Screw the wing onto a toy airplane with a screwdriver" data-tag="sim · 1.5–10×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Screw the wing onto a toy airplane with a screwdriver"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/toy-airplane.mp4" poster="media/show/toy-airplane.jpg"></video><span class="bt-cap">Screw the wing onto a toy airplane with a screwdriver</span></button></figure></div><div class="bento reveal" data-n="4"><div class="bt bt-head"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 20a6.5 6.5 0 0 0-3-5.5"/></svg></span><h3>Bimanual long-horizon coordination</h3><p>Two hands, many steps in order: a whole table, a knot, a cup stack, breakfast.</p><span class="bt-n">4 tasks</span></div><figure class="bt bt-big" data-full="media/full/table-bussing.mp4" data-title="Clear the table: food, paper, dishes and cutlery, each to its bin or rack" data-tag="sim · 4×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Clear the table: food, paper, dishes and cutlery, each to its bin or rack"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/table-bussing.mp4" poster="media/show/table-bussing.jpg"></video><span class="bt-cap">Clear the table: food, paper, dishes and cutlery, each to its bin or rack</span></button></figure><figure class="bt bt-sm" data-full="media/full/overhand-knot.mp4" data-title="Tie an overhand knot in a cord with both hands" data-tag="sim · 13× → 2.5×" data-note="two hands; small props on the table hold up the cord without clamping it; the knot is shown while both hands still hold it; simulated with our rope solver"><button class="clip-media" type="button" aria-label="Watch larger: Tie an overhand knot in a cord with both hands"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/overhand-knot.mp4" poster="media/show/overhand-knot.jpg"></video><span class="bt-cap">Tie an overhand knot in a cord with both hands</span></button></figure><figure class="bt bt-sm" data-full="media/full/sport-stack.mp4" data-title="Sport-stack cups 3-6-3 up and back down" data-tag="sim · 24×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Sport-stack cups 3-6-3 up and back down"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/sport-stack.mp4" poster="media/show/sport-stack.jpg"></video><span class="bt-cap">Sport-stack cups 3-6-3 up and back down</span></button></figure><figure class="bt bt-sm" data-full="media/full/make-toast.mp4" data-title="Make toast: bread in, lever down, both slices onto the plate" data-tag="sim · 2–8×" data-note=""><button class="clip-media" type="button" aria-label="Watch larger: Make toast: bread in, lever down, both slices onto the plate"><video muted loop playsinline preload="none" data-autoplay data-src="media/show/make-toast.mp4" poster="media/show/make-toast.jpg"></video><span class="bt-cap">Make toast: bread in, lever down, both slices onto the plate</span></button></figure></div></div></section>
+
+<section class="band" id="method">
+  <div class="col reveal">
+    <p class="kicker">How it works</p>
+    <h2>A teacher you can verify, then a student that goes beyond it.</h2>
+    <p>People write one sentence. Agents with separate jobs do the rest: they build the scene, write the check, write
+      the program, and later diagnose the student. In simulation there are <b>no human demonstrations, no hand-written
+      controllers and no human labels</b>.</p>
+  </div>
+
+  <div class="wide mflow" id="story">
+    <ol class="flow" aria-label="The pipeline">
+      <li data-k="0"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h9"/></svg></span><b>Goal</b><small>one sentence</small></li><li data-k="1"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5 M12 12v9"/></svg></span><b>Scene</b><small>built by an agent</small></li><li data-k="2"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><b>Success check</b><small>frozen first</small></li><li data-k="3"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg></span><b>Teacher program</b><small>passes the check</small></li><li data-k="4"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 9l4 2-4 2z"/></svg></span><b>Demonstrations</b><small>every solved layout</small></li><li data-k="5"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><b>Student + RL</b><small>goes past the teacher</small></li><li data-k="6"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 15c-1.5 1.5-2 4-2 6 2 0 4.5-.5 6-2M9 15l-2.5-2.5C8 8 11.5 4 20 4c0 8.5-4 12-8.5 13.5z"/><circle cx="14.5" cy="9.5" r="1.6"/></svg></span><b>Real robot</b><small>plus agent diagnosis</small></li>
+    
+      <li class="loop" aria-hidden="true"><span class="lp-bar"></span><span class="lp-up" style="grid-column:4;--d:0.75s"><i>Fix teacher</i></span><span class="lp-up" style="grid-column:5;--d:0.5s"><i>Add demos</i></span><span class="lp-up" style="grid-column:6;--d:0.25s"><i>Revise reward</i></span><span class="lp-down" style="grid-column:7;--d:0s"><i>Agent diagnosis</i></span></li>
+    </ol>
+    <div class="story">
+    <div class="story-media">
+      <div class="mpairs"><figure class="clip mpair" data-full="media/real/pour1_h.mp4" data-title="Pour the lego brick into the big bowl · Episode 1" data-tag="real · 2× | simulation · 2×"><button class="clip-media" type="button" aria-label="Watch larger: Episode 1, real robot and simulation"><video muted loop playsinline preload="none" data-autoplay data-src="media/real/pour1_h.mp4" poster="media/real/pour1_h.jpg"></video><span class="rs-lab rs-a">Real robot · 2×</span><span class="rs-lab rs-b">Simulation · 2×</span></button><figcaption>Episode 1</figcaption></figure><figure class="clip mpair" data-full="media/real/pour2_h.mp4" data-title="Pour the lego brick into the big bowl · Episode 2" data-tag="real · 2× | simulation · 2×"><button class="clip-media" type="button" aria-label="Watch larger: Episode 2, real robot and simulation"><video muted loop playsinline preload="none" data-autoplay data-src="media/real/pour2_h.mp4" poster="media/real/pour2_h.jpg"></video><span class="rs-lab rs-a">Real robot · 2×</span><span class="rs-lab rs-b">Simulation · 2×</span></button><figcaption>Episode 2</figcaption></figure></div><p class="pair-cap"><b>One task, start to finish:</b> “Pour the lego brick into the big bowl.”</p>
+    </div>
+    <div class="story-steps">
+      <article class="step" data-k="0,1">
+        <p class="step-n"><span>1</span>Scene builder</p>
+        <h3>Build the scene from the goal</h3>
+        <p>Scenes are built by agentic workflows <b>from a library of assets</b>, each with a pool of randomized
+          layouts that settle with every object in reach, split into layouts for development and held-out layouts for
+          grading.</p>
+        <div class="card" aria-label="The scene, in plain words">
+          <p class="card-head">scene <span>from the goal</span></p>
+          <ul class="clauses">
+            <li>table, a small bowl with a lego brick in it, a big bowl</li>
+            <li>two arms with five-finger hands</li>
+            <li>layouts: development, held-out</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="step" data-k="2">
+        <p class="step-n"><span>2</span>Spec writer</p>
+        <h3>Freeze the check first</h3>
+        <p>The sentence becomes an executable check over simulator state. It must <b>fail a robot that holds still
+          and one that idles</b>, then it is frozen, so the solver cannot bend it.</p>
+        <div class="card" aria-label="The check, in plain words">
+          <p class="card-head">check <span>in plain words</span></p>
+          <ul class="clauses">
+            <li>the brick ends inside the big bowl, off the table, still for the last 1/3 s</li>
+            <li>at the end, the robot does not touch the brick</li>
+            <li>the hand never grips or pushes the brick: it moves only by pouring</li>
+            <li>the small bowl is tipped at least 30° when the brick leaves it</li>
+          </ul>
+          <p class="selftest"><span>holding still → fail</span></p>
+        </div>
+      </article>
+
+      <article class="step" data-k="3">
+        <p class="step-n"><span>3</span>Solver + reviewer</p>
+        <h3>Write a program that passes it</h3>
+        <p>The solver reads poses, velocities and contacts straight from the simulator, or works from its camera images. A <b>reviewer from another
+          model family</b> reads the program and its rollouts, hunting for unsafe contacts and for ways to pass
+          without doing the task. Only the spec writer may revise a disputed check.</p>
+        <div class="card" aria-label="The teacher program, simplified">
+          <p class="card-head">program <span>simplified</span></p>
+<pre class="prog"><span class="ln"><span class="f">grasp_small_bowl</span>()  <span class="c"># thumb inside the rim</span></span>
+<span class="ln"><span class="f">lift</span>(); <span class="f">carry_over_big_bowl</span>()  <span class="c"># upright</span></span>
+<span class="ln"><span class="f">tip_until_brick_drops</span>()  <span class="c"># about the lip</span></span>
+<span class="ln"><span class="f">turn_upright_and_carry_back</span>()</span>
+<span class="ln"><span class="f">set_small_bowl_down</span>()  <span class="c"># near its start</span></span>
+<span class="ln"><span class="f">open_hand</span>(); <span class="f">retreat</span>()</span></pre>
+        </div>
+      </article>
+
+      <article class="step" data-k="4,5">
+        <p class="step-n"><span>4</span>Student</p>
+        <h3>Learn from the teacher, then go past it</h3>
+        <p>The program demonstrates on every layout it solves, and a pretrained vision-language-action policy is
+          fine-tuned on those demonstrations. Then <b>RL in parallel simulations</b> per task
+          takes the student further than its teacher: on four pilot tasks it ends <b>as fast as
+          the teacher or faster</b>, and its success climbs from 62% to 97%.</p>
+        <div class="card sees">
+          <div><p class="card-head">the teacher reads</p>
+            <ul><li>object poses and velocities</li><li>contacts and forces</li><li>mesh geometry</li></ul></div>
+          <div><p class="card-head">the student sees</p>
+            <ul><li>one ego camera, two wrist cameras</li><li>its own joints</li><li>the goal sentence</li></ul></div>
+        </div>
+      </article>
+
+      <article class="step" data-k="6">
+        <p class="step-n"><span>5</span>Real robot + agent diagnosis</p>
+        <h3>Deploy, and let the agent find what to fix</h3>
+        <p>The student runs on the real robot in real time, with no agent and no simulator in the loop. Where it
+          falls short, an agent reads the student's rollouts, <b>names the cause in a sentence</b>, and changes the
+          teacher, the demonstrations or the reward, never the robot.</p>
+        <div class="card diag-card">
+          <div class="diag-row"><div class="diag"><p class="diag-k">Agent diagnosis</p><p class="diag-q">“Released too early.”</p></div>
+            <ul class="fixes"><li>Fix the teacher</li><li>Add demonstrations</li><li>Revise the reward</li></ul></div>
+          <div class="diag-mini"><figure class="clip bad" data-full="media/real/diag_fail.mp4" data-title="Released too early: the brick misses the bowl." data-tag="sim · 1×"><button class="clip-media" type="button" aria-label="Watch larger: Released too early: the brick misses the bowl."><video muted loop playsinline preload="none" data-autoplay data-src="media/real/diag_fails.mp4" poster="media/real/diag_fail.jpg"></video></button><figcaption>Released too early: the brick misses the bowl.</figcaption></figure><figure class="clip good" data-full="media/real/diag_ok.mp4" data-title="Same layout, after the fix: the release waits." data-tag="sim · 1×"><button class="clip-media" type="button" aria-label="Watch larger: Same layout, after the fix: the release waits."><video muted loop playsinline preload="none" data-autoplay data-src="media/real/diag_oks.mp4" poster="media/real/diag_ok.jpg"></video></button><figcaption>Same layout, after the fix: the release waits.</figcaption></figure></div>
+        </div>
+      </article>
+    </div>
+    </div>
+  </div>
+
+  <div class="wide harness reveal">
+    <p class="harness-title">A harness built for five-finger hands</p>
+    <div class="tools">
+      <div class="tool"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg></span><div><h4>Grasps written as contacts</h4><p>The agent states a grasp as
+        contact points and surface normals per finger; a fingertip IK helper places the pads, and per-finger forces
+        confirm the touch.</p></div></div>
+      <div class="tool"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5 M12 12v9"/></svg></span><div><h4>Geometry the program can ask for</h4><p>Meshes give keypoints,
+        clearances, and each opening's axis, depth and radius, so a check can state an insertion precisely and the
+        program can align to it.</p></div></div>
+      <div class="tool"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 9l4 2-4 2z"/></svg></span><div><h4>A video of the goal, as a hint</h4><p>Optionally, a video of the task
+        shows the solver what success looks like. It can be generated from the scene's first frame and the goal, or
+        recorded from a person; the solver takes no positions or other quantities from it.</p></div></div>
+    </div>
+  </div>
+  <div class="col reveal">
+    <p class="fine">The spec writer and the solver share a model family (for example Claude Opus 5.5 <a class='cite' href='#ref-1'>[1]</a>); the reviewer comes from another (for example GPT-6.2-Astra <a class='cite' href='#ref-2'>[2]</a>). A session runs for two or four hours and costs about $6 or $14 at API prices.
+      Scenes are simulated in Genesis <a class="cite" href="#ref-3">[3]</a>. Across our sessions the spec writer accepted 16 check revisions, 14 of them
+      stricter than before.</p>
+  </div>
+</section>
+
+<section class="band" id="demo">
+  <div class="col reveal">
+    <p class="kicker">Try it</p>
+    <h2>Now run one yourself.</h2>
+    <p>A <b>3D interactive session</b>, right in your browser. Pick a task, drag the highlighted object anywhere,
+      press <b>Run</b>, and follow the agent-written program line by line as the robot executes it. Every placement
+      on offer is one where the program passes its check.</p>
+  </div>
+  <div class="wide reveal">
+    <div class="viewer" id="viewer" data-src="viewer/index.html" data-warm="viewer/index.html,viewer/viewer.js,viewer/style.css,viewer/vendor/three/addons/controls/OrbitControls.js,viewer/vendor/three/addons/loaders/GLTFLoader.js,viewer/vendor/three/addons/utils/BufferGeometryUtils.js,viewer/vendor/three/three.module.min.js,viewer/data/config.json,viewer/data/robots/robot_real.glb,viewer/data/tasks/marker_to_blue_holder/manifest.json,viewer/data/tasks/marker_to_blue_holder/scene.json,viewer/data/tasks/marker_to_blue_holder/program.json,viewer/data/tasks/marker_to_blue_holder/objects.glb,viewer/data/tasks/marker_to_blue_holder/r/c176.wvr">
+      <button class="viewer-start" id="viewerStart" type="button">
+        <span class="play"></span>
+        <span class="viewer-start-text"><b>Load the interactive demo</b><small>3D, runs in your browser · about 3 MB to start</small></span>
+      </button>
+    </div>
+    <p class="caption">Each rollout is judged by the check an agent wrote from the one-sentence goal. Orbit with a drag
+      on empty space; pinch or Ctrl + scroll to zoom.</p>
+  </div>
+</section>
+
+<section class="band" id="results">
+  <div class="col reveal">
+    <p class="kicker">Results</p>
+    <h2>What the evidence says.</h2>
+  </div>
+
+  <div class="subsec" id="reach">
+    <div class="col reveal">
+      <p class="claim"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 20a6.5 6.5 0 0 0-3-5.5"/></svg></span><span>Finding 1</span></p>
+      <h3>Agents solve more tasks than teleoperators</h3>
+      <p class="take">On 66 generated tasks, agent programs pass <b>58</b>. Human teleoperators, with the same scenes
+        and hand controller, record at least one success on <b>40</b> in one collection round.</p>
+    </div>
+    <div class="wide reveal">
+      <figure class="chart" id="chart-reach">
+        <figcaption><b>66 tasks, by who solved them</b><span>one square per task</span></figcaption>
+        <div class="plot"></div>
+        <details><summary>View as table</summary><table><thead><tr><th>Solved by</th><th>Tasks</th></tr></thead><tbody>
+          <tr><td>Agent and teleoperator</td><td>38</td></tr><tr><td>Agent only</td><td>20</td></tr>
+          <tr><td>Teleoperator only</td><td>2</td></tr><tr><td>Neither</td><td>6</td></tr></tbody></table></details>
+      </figure>
+    </div>
+    <div class="wide strip reveal">
+      <figure class="clip" data-full="media/full/solder-resistor.mp4" data-title="Solder a resistor" data-tag="sim · 1×"><button class="clip-media" type="button" aria-label="Watch larger: Solder a resistor"><video muted loop playsinline preload="none" data-autoplay data-src="media/full/solder-resistor.mp4" poster="media/wall/solder-resistor.jpg"></video></button><figcaption>Solder a resistor</figcaption></figure>
+      <figure class="clip" data-full="media/full/throw-ball-basket.mp4" data-title="Throw into a basket" data-tag="sim · 1×"><button class="clip-media" type="button" aria-label="Watch larger: Throw into a basket"><video muted loop playsinline preload="none" data-autoplay data-src="media/full/throw-ball-basket.mp4" poster="media/wall/throw-ball-basket.jpg"></video></button><figcaption>Throw into a basket</figcaption></figure>
+      <figure class="clip" data-full="media/full/open-fridge.mp4" data-title="Open the fridge" data-tag="sim · 1×"><button class="clip-media" type="button" aria-label="Watch larger: Open the fridge"><video muted loop playsinline preload="none" data-autoplay data-src="media/full/open-fridge.mp4" poster="media/wall/open-fridge.jpg"></video></button><figcaption>Open the fridge</figcaption></figure>
+      <figure class="clip" data-full="media/full/hat-on-bust.mp4" data-title="Put a hat on a head" data-tag="sim · 1×"><button class="clip-media" type="button" aria-label="Watch larger: Put a hat on a head"><video muted loop playsinline preload="none" data-autoplay data-src="media/full/hat-on-bust.mp4" poster="media/wall/hat-on-bust.jpg"></video></button><figcaption>Put a hat on a head</figcaption></figure>
+      <p class="strip-note">A few of the agent programs from the <a href="#tasks">task wall</a>.</p>
+    </div>
+    <div class="col reveal">
+      <details class="more"><summary>More detail</summary>
+        <p>Agents wrote checks for all 66 tasks, which had none before. Twenty tasks were solved only by agents, two
+          only by operators. Because the solver can read its check, two people judged the 58 passing rollouts blind,
+          mixed with failures: both confirmed 52, both rejected 2, and they split on 4; three of the splits involve
+          effects the simulator does not draw, such as water. On the stricter bar of at least 9 of 10 unseen layouts,
+          27 programs pass. A teleoperated demonstration costs about 1.8 operator-minutes each time; once a program
+          is verified, more demonstrations cost only simulation.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="subsec" id="checks">
+    <div class="col reveal">
+      <p class="claim"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Finding 2</span></p>
+      <h3>The checks agree with people about as well as people do</h3>
+      <p class="take">Over 950 evaluation rollouts, agent-written checks agree with human labels at
+        <b>Cohen's κ = 0.72</b>. Two human labelers agree with each other at 0.75.</p>
+    </div>
+    <div class="wide reveal tiles">
+      <div class="tile no"><p class="num">0</p><p class="lab">passes for holding still, idling or pushing objects around, in a stress test of 447 rollouts on 35 tasks</p></div>
+      <div class="tile yes"><p class="num">105<small> / 105</small></p><p class="lab">genuine successes passed in the same test</p></div>
+      <div class="tile no"><p class="num">≤ 1<small> / 320</small></p><p class="lab">clear failures accepted, and that one did not repeat on a rerun</p></div>
+      <div class="tile no"><p class="num">0<small> / 403</small></p><p class="lab">episodes accepted that an external benchmark's official grader rejected</p></div>
+    </div>
+    <div class="col reveal">
+      <details class="more"><summary>More detail</summary>
+        <p>The external benchmark is EmbodiedSWE-Bench <a class="cite" href="#ref-4">[4]</a>: on 10 of its tasks, with the official graders hidden from the
+          spec writer, our checks were never looser than theirs, and our 32 false failures come from stricter
+          conditions. On four tasks that also have a hand-written check, the hand-written checks let through 3 of 18
+          clear near misses; the agent-written ones let through none. Where checks and people still disagree, the
+          cause is mostly the sentence, not the check: “pick up” can mean an event or an end state.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="subsec" id="learning">
+    <div class="col reveal">
+      <p class="claim"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-7"/></svg></span><span>Finding 3</span></p>
+      <h3>Agent demonstrations teach about as well as human ones, and start RL faster</h3>
+      <p class="take">Fine-tuned on 50 agent demonstrations instead of 50 teleoperated ones, a student first reaches
+        90% success in <b>44% fewer RL steps</b> on average. Without demonstrations, the same RL almost never succeeds.</p>
+    </div>
+    <div class="wide reveal">
+      <figure class="chart" id="chart-rl">
+        <figcaption><b>Success during RL, by where the student started</b><span>% of 128 evaluation episodes · one run per curve</span></figcaption>
+        <div class="legend" id="rl-legend"></div>
+        <div class="plot multiples"></div>
+        <details><summary>View as table</summary><div id="rl-table"></div></details>
+      </figure>
+    </div>
+    <div class="col reveal">
+      <details class="more"><summary>More detail</summary>
+        <p>Before RL, the two sources are comparable. We fine-tuned the same base policy on five agent demonstrations
+          or five teleoperated ones per task, across 29 tasks with the same layouts, recipe and three seeds. Students
+          reach 12.7% success from agent demonstrations and 14.1% from teleoperated ones, against 0.1% for the base
+          policy; the difference is not statistically significant (95% CI −8.5 to +6.0 points). The RL runs use the
+          same PPO recipe and the same staged rewards for both starting points.</p>
+      </details>
+      <p class="take sm">A verified program is not always a learnable one. Where demonstrations replay cleanly, one
+        default recipe is enough; where they do not, the agent diagnoses the replays and changes the data or the
+        recipe.</p>
+    </div>
+    <div class="wide reveal">
+      <figure class="chart" id="chart-table">
+        <figcaption><b>Fine-tuning alone, before any RL</b><span>successes on held-out layouts · teacher of 20, student of 100</span></figcaption>
+        <div class="tablewrap"><table class="recipes">
+          <thead><tr><th>Task</th><th>Teacher</th><th>Student, base</th><th>Student, fine-tuned</th><th>What the agent's diagnosis changed</th></tr></thead>
+          <tbody id="recipes-body"></tbody>
+        </table></div>
+        <p class="chart-note">Fine-tuned: the default recipe (50 demonstrations) where at least 45 replay open
+          loop, otherwise the task-specific recipe from one diagnosis pass.</p>
+      </figure>
+    </div>
+  </div>
+
+  <div class="subsec" id="beyond">
+    <div class="col reveal">
+      <p class="claim"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 15c-1.5 1.5-2 4-2 6 2 0 4.5-.5 6-2M9 15l-2.5-2.5C8 8 11.5 4 20 4c0 8.5-4 12-8.5 13.5z"/><circle cx="14.5" cy="9.5" r="1.6"/></svg></span><span>Finding 4</span></p>
+      <h3>RL takes the student past its teacher</h3>
+      <p class="take">After RL the student is as fast as its teacher or faster on all four pilot tasks, and with half
+        of the resets drawn from a wider area, <b>success on unseen wide layouts more than doubles</b>.</p>
+    </div>
+    <div class="wide reveal two">
+      <figure class="chart" id="chart-wide">
+        <figcaption><b>Success before and after 90 RL steps</b><span>% of held-out layouts</span></figcaption>
+        <div class="plot"></div>
+        <details><summary>View as table</summary><table><thead><tr><th>Task, layouts</th><th>Before RL</th><th>After RL</th></tr></thead><tbody>
+          <tr><td>Lid, wide</td><td>9.0%</td><td>29.5%</td></tr><tr><td>Lid, default</td><td>57.5%</td><td>100%</td></tr>
+          <tr><td>Lego, wide</td><td>16.5%</td><td>37.5%</td></tr><tr><td>Lego, default</td><td>62.5%</td><td>97%</td></tr></tbody></table></details>
+      </figure>
+      <figure class="chart" id="chart-multi">
+        <figcaption><b>One student for four tasks, against four single-task students</b><span>% success after RL</span></figcaption>
+        <div class="plot"></div>
+        <details><summary>View as table</summary><table><thead><tr><th>Task</th><th>Single-task</th><th>Multi-task</th></tr></thead><tbody>
+          <tr><td>Lid</td><td>97%</td><td>100%</td></tr><tr><td>Marble</td><td>100%</td><td>100%</td></tr>
+          <tr><td>Marker</td><td>94%</td><td>91%</td></tr><tr><td>Lego</td><td>96%</td><td>86%</td></tr></tbody></table></details>
+      </figure>
+    </div>
+    <div class="col reveal">
+      <details class="more"><summary>More detail</summary>
+        <p>The student succeeds more often than its teacher on lid removal and lego pouring, and is faster than the
+          teacher on marble, marker and lego. On the 200 held-out wide layouts, success more than doubles while
+          success on the default layouts still climbs. A single student trained on all four tasks, with the same recipe
+          and multi-task RL, ends 2.5 points below the four specialists on average. The reward does not have to be
+          hand-made: on lego pouring, RL on a reward built from the spec writer's frozen check matches RL on the
+          existing staged reward, at 86.7% success at the same step.</p>
+      </details>
+    </div>
+  </div>
+
+</section>
+
+<section class="band" id="real"><div class="col reveal"><p class="kicker">Real robot</p><h2>On the real robot, beside its simulation.</h2><p>Every real episode is an <b>RL-trained visuomotor policy transferred zero-shot from simulation</b> to the real robot. Each one starts from one of the simulated layouts, placed to within about 1 cm, so the same rollout can be watched twice: <b>on the real robot and in simulation</b>. The robot has two 7-DoF Tianji Marvin arms, each with a 20-DoF Wuji five-finger hand.</p></div><div class="wide"><div class="rs2"><article class="rs-card rs-feature reveal" style="transition-delay:0.00s" data-eps="[{&quot;label&quot;: &quot;Episode 1&quot;, &quot;h&quot;: &quot;media/real/cap1_h.mp4&quot;, &quot;v&quot;: &quot;media/real/cap1_v.mp4&quot;, &quot;real&quot;: &quot;3\u00d7&quot;, &quot;sim&quot;: &quot;2\u00d7&quot;}, {&quot;label&quot;: &quot;Episode 2&quot;, &quot;h&quot;: &quot;media/real/cap2_h.mp4&quot;, &quot;v&quot;: &quot;media/real/cap2_v.mp4&quot;, &quot;real&quot;: &quot;3\u00d7&quot;, &quot;sim&quot;: &quot;3\u00d7&quot;}]"><div class="rs-stage"><video muted playsinline preload="none" data-autoplay data-src="media/real/cap1_h.mp4" poster="media/real/cap1_h.jpg"></video><span class="rs-lab rs-a">Real robot · 3×</span><span class="rs-lab rs-b">Simulation · 2×</span><span class="rs-prog"><i></i></span></div><div class="rs-text"><h3>Put the cap back on the marker</h3><div class="rs-eps" role="group" aria-label="Episode"><button type="button" aria-pressed="true">Episode 1</button><button type="button" aria-pressed="false">Episode 2</button></div></div></article><div class="rs-grid"><article class="rs-card reveal" style="transition-delay:0.08s" data-eps="[{&quot;label&quot;: &quot;Episode 1&quot;, &quot;h&quot;: &quot;media/real/marker1_h.mp4&quot;, &quot;v&quot;: &quot;media/real/marker1_v.mp4&quot;, &quot;real&quot;: &quot;2\u00d7&quot;, &quot;sim&quot;: &quot;2\u00d7&quot;}, {&quot;label&quot;: &quot;Episode 2&quot;, &quot;h&quot;: &quot;media/real/marker2_h.mp4&quot;, &quot;v&quot;: &quot;media/real/marker2_v.mp4&quot;, &quot;real&quot;: &quot;2\u00d7&quot;, &quot;sim&quot;: &quot;2\u00d7&quot;}]"><div class="rs-stage"><video muted playsinline preload="none" data-autoplay data-src="media/real/marker1_v.mp4" poster="media/real/marker1_v.jpg"></video><span class="rs-lab rs-a">Real robot · 2×</span><span class="rs-lab rs-b">Simulation · 2×</span><span class="rs-prog"><i></i></span></div><div class="rs-text"><h3>Move the marker to the blue holder</h3><div class="rs-eps" role="group" aria-label="Episode"><button type="button" aria-pressed="true">Episode 1</button><button type="button" aria-pressed="false">Episode 2</button></div></div></article><article class="rs-card reveal" style="transition-delay:0.16s" data-eps="[{&quot;label&quot;: &quot;Episode 1&quot;, &quot;h&quot;: &quot;media/real/pour1_h.mp4&quot;, &quot;v&quot;: &quot;media/real/pour1_v.mp4&quot;, &quot;real&quot;: &quot;2\u00d7&quot;, &quot;sim&quot;: &quot;2\u00d7&quot;}, {&quot;label&quot;: &quot;Episode 2&quot;, &quot;h&quot;: &quot;media/real/pour2_h.mp4&quot;, &quot;v&quot;: &quot;media/real/pour2_v.mp4&quot;, &quot;real&quot;: &quot;2\u00d7&quot;, &quot;sim&quot;: &quot;2\u00d7&quot;}]"><div class="rs-stage"><video muted playsinline preload="none" data-autoplay data-src="media/real/pour1_v.mp4" poster="media/real/pour1_v.jpg"></video><span class="rs-lab rs-a">Real robot · 2×</span><span class="rs-lab rs-b">Simulation · 2×</span><span class="rs-prog"><i></i></span></div><div class="rs-text"><h3>Pour the lego brick into the big bowl</h3><div class="rs-eps" role="group" aria-label="Episode"><button type="button" aria-pressed="true">Episode 1</button><button type="button" aria-pressed="false">Episode 2</button></div></div></article><article class="rs-card reveal" style="transition-delay:0.24s" data-eps="[{&quot;label&quot;: &quot;Episode 1&quot;, &quot;h&quot;: &quot;media/real/marble1_h.mp4&quot;, &quot;v&quot;: &quot;media/real/marble1_v.mp4&quot;, &quot;real&quot;: &quot;1\u00d7&quot;, &quot;sim&quot;: &quot;0.7\u00d7&quot;}, {&quot;label&quot;: &quot;Episode 2&quot;, &quot;h&quot;: &quot;media/real/marble2_h.mp4&quot;, &quot;v&quot;: &quot;media/real/marble2_v.mp4&quot;, &quot;real&quot;: &quot;1\u00d7&quot;, &quot;sim&quot;: &quot;0.8\u00d7&quot;}]"><div class="rs-stage"><video muted playsinline preload="none" data-autoplay data-src="media/real/marble1_v.mp4" poster="media/real/marble1_v.jpg"></video><span class="rs-lab rs-a">Real robot · 1×</span><span class="rs-lab rs-b">Simulation · 0.7×</span><span class="rs-prog"><i></i></span></div><div class="rs-text"><h3>Pick up the marble from the plate</h3><div class="rs-eps" role="group" aria-label="Episode"><button type="button" aria-pressed="true">Episode 1</button><button type="button" aria-pressed="false">Episode 2</button></div></div></article></div></div></div></section>
+
+<section class="band" id="tasks">
+  <div class="col reveal">
+    <p class="kicker">Task gallery</p>
+    <h2>Scaling scenes and solutions.</h2>
+    <p>Agents build the task scenes and write the teacher programs, so the gallery grows with compute, not with
+      operator hours: tools, pouring, throwing and catching, latches and lids, handing things to people. Every tile is
+      a teacher program replayed in simulation, passing its check. Hover to play, click for the full goal.</p>
+  </div>
+  <div class="wide reveal">
+    <div class="wall" id="wall"></div>
+  </div>
+</section>
+
+<section class="band" id="limits">
+  <div class="col reveal">
+    <p class="kicker">Limitations</p>
+    <h2>Where it still falls short.</h2>
+    <ul class="limits-lite">
+      <li><b>Simulation is not the world.</b> Teacher programs work from what the simulator models. Liquids, cloth and
+        similar effects are hard to build, solve and check, and every policy still has to cross the gap to the real
+        robot.</li>
+      <li><b>Solving is not teaching.</b> A program that passes its check does not always give demonstrations that a
+        policy learns from easily; some tasks need more data or a different recipe.</li>
+      <li><b>Words can be read more than one way.</b> A goal like “pick up” can mean a moment or an end state, and a
+        check can read it differently from a person.</li>
+    </ul>
+  </div>
+  <div class="col reveal">
+    <p class="kicker">Related work</p>
+    <p class="related">Coding agents are already writing robot programs and generating training data for robot learning. Cléo <a class="cite" href="#ref-5">[5]</a> has agents build
+      simulations and train fast policies that run on real robots. EmbodiedSWE <a class="cite" href="#ref-4">[4]</a> has coding agents solve
+      long-horizon dexterous tasks in simulation and expands their solutions into training data. Agentic-Teacher <a class="cite" href="#ref-6">[6]</a>
+      turns a policy's failures into corrective data. DexTutor explores coding agents as a scalable source of both
+      dexterous skills and supervision. Given tasks without predefined graders, agents write and freeze success checks
+      before solving, which we validate against human judgments. A single check can verify teacher solutions, filter
+      demonstrations, evaluate students, and provide RL rewards. Through direct comparisons with human teleoperation, we
+      investigate whether agent teachers can expand the repertoire of demonstrable skills and how effectively students
+      learn from their demonstrations. We further explore whether reinforcement learning can enable students to
+      surpass their teachers.</p>
+  </div>
+  <div class="col reveal">
+    <p class="kicker">References</p>
+    <ol class="refs">
+      <li id="ref-1">Anthropic. <a href="https://www.anthropic.com/news/claude-opus-5-5">Claude Opus 5.5</a>. 2026.</li>
+      <li id="ref-2">OpenAI. <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol">GPT-6.2 Astra</a>. 2026.</li>
+      <li id="ref-3">Genesis Authors. <a href="https://github.com/Genesis-Embodied-AI/genesis-world">Genesis: A Generative and Universal Physics Engine for Robotics and Beyond</a>. 2024.</li>
+      <li id="ref-4">Shen et al. <a href="https://arxiv.org/abs/2609.27308">EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics</a>. arXiv, 2026.</li>
+      <li id="ref-5">Zhang et al. <a href="https://cleo.blog/">Cléo: From Robot-Use To Robot-Dev Agents</a>. Blog post, 2026.</li>
+      <li id="ref-6">Teng et al. <a href="https://arxiv.org/abs/2611.17394">Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training</a>. arXiv, 2026.</li>
+    </ol>
+  </div>
+</section>
+
+<nav class="rail" id="rail" aria-label="Reading progress"></nav>
+
+<section class="band" id="cite">
+  <div class="col cite reveal">
+    <p class="kicker">Cite</p>
+    <p class="cite-sub">If this work is useful to you, please cite it as:</p>
+    <div class="citebox"><div class="citebar"><span>BibTeX</span><button class="copy" data-copy="bibtex" type="button">Copy</button></div><div class="bibview" aria-hidden="true"><span class="bl"><span class="bt">@misc</span>{<span class="bid">cao2026dextutor</span>,</span><span class="bl bf"><span class="bk">title</span><span class="bp"> = </span><span class="bv">{DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies}</span>,</span><span class="bl bf"><span class="bk">author</span><span class="bp"> = </span><span class="bv">{Cao, Junyi and Li, Sikai and Choi, Jaehoon and Son, Sanghyun and Wang, Zu and Xu, Zhenjia and Wang, Tsun-Hsuan and Wang, Yufei and Qiao, Yi-Ling and Ding, Mingyu and Gan, Chuang}</span>,</span><span class="bl bf"><span class="bk">howpublished</span><span class="bp"> = </span><span class="bv">{Blog post}</span>,</span><span class="bl bf"><span class="bk">year</span><span class="bp"> = </span><span class="bv">{2026}</span></span><span class="bl">}</span></div><pre class="bibraw" id="bibtex">@misc{cao2026dextutor,
+  title        = {DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies},
+  author       = {Cao, Junyi and Li, Sikai and Choi, Jaehoon and Son, Sanghyun and Wang, Zu and Xu, Zhenjia and Wang, Tsun-Hsuan and Wang, Yufei and Qiao, Yi-Ling and Ding, Mingyu and Gan, Chuang},
+  howpublished = {Blog post},
+  year         = {2026}
+}</pre></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies</p>
+</footer>
+
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Task clip">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <video id="lightboxVideo" muted loop playsinline controls></video>
+    <p class="lightbox-cat" id="lightboxCat"></p>
+    <p class="lightbox-goal" id="lightboxGoal"></p>
+    <p class="lightbox-note" id="lightboxNote">Agent-written program · simulation · 1×</p>
+  </div>
+</div>
+<div class="tip" id="tip" hidden></div>
+
+<script src="page.js" defer></script>
+</body>
+</html>

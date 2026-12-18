@@ -1,0 +1,166 @@
+{
+ "format": "wv-program-1",
+ "caption": "Simplified from the agent-written program",
+ "sections": {
+  "setup": {
+   "label": "Planning",
+   "color": "#8b949e"
+  },
+  "reach": {
+   "label": "Reaching",
+   "color": "#79c0ff"
+  },
+  "lift": {
+   "label": "Lifting",
+   "color": "#d29922"
+  },
+  "carry": {
+   "label": "Carrying",
+   "color": "#58a6ff"
+  },
+  "place": {
+   "label": "Placing",
+   "color": "#3fb950"
+  },
+  "finish": {
+   "label": "Finishing",
+   "color": "#6e7681"
+  }
+ },
+ "lines": [
+  {
+   "text": "def solve():",
+   "indent": 0,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "arm = the hand nearer the corn",
+   "indent": 1,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "grip = thumb against two fingers, around the corn's middle",
+   "indent": 1,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": "shaped by fingertip IK"
+  },
+  {
+   "text": "place_point = the plate spot nearest the corn",
+   "indent": 1,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": "4.5 cm inside the plate's edge"
+  },
+  {
+   "text": "reach_above_corn()",
+   "indent": 1,
+   "phases": [
+    "move1"
+   ],
+   "section": "reach",
+   "block": null,
+   "comment": "hand open, 7 cm above it"
+  },
+  {
+   "text": "descend_and_close()",
+   "indent": 1,
+   "phases": [
+    "move2"
+   ],
+   "section": "reach",
+   "block": null,
+   "comment": "fingers close over the last part of the descent"
+  },
+  {
+   "text": "load_gently()",
+   "indent": 1,
+   "phases": [
+    "move3"
+   ],
+   "section": "lift",
+   "block": null,
+   "comment": "rise 1.2 cm until thumb and fingers both hold it"
+  },
+  {
+   "text": "lift()",
+   "indent": 1,
+   "phases": [
+    "move4"
+   ],
+   "section": "lift",
+   "block": null,
+   "comment": "10 cm up"
+  },
+  {
+   "text": "carry_over_plate()",
+   "indent": 1,
+   "phases": [
+    "move5"
+   ],
+   "section": "carry",
+   "block": null,
+   "comment": "6 cm above the place point; the other hand steps aside if it is in the way"
+  },
+  {
+   "text": "lower_onto_plate()",
+   "indent": 1,
+   "phases": [
+    "move6"
+   ],
+   "section": "place",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "open_hand()",
+   "indent": 1,
+   "phases": [
+    "move7"
+   ],
+   "section": "place",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "retreat_up_and_back()",
+   "indent": 1,
+   "phases": [
+    "move8"
+   ],
+   "section": "finish",
+   "block": null,
+   "comment": "8 cm up, 4 cm back"
+  },
+  {
+   "text": "go_home()",
+   "indent": 1,
+   "phases": [
+    "move9"
+   ],
+   "section": "finish",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "# then the robot holds still while the result is checked",
+   "indent": 1,
+   "phases": [
+    "end"
+   ],
+   "section": "finish",
+   "block": null,
+   "comment": null
+  }
+ ],
+ "end_phase": "end",
+ "notes": "Each line lists the program's moves it covers: the agent's program calls one motion helper per step of its plan; the viewer's wrapper numbers those calls (move1, move2, ...) as they return."
+}

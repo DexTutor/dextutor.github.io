@@ -1,0 +1,130 @@
+{
+ "format": "wv-program-1",
+ "caption": "Simplified from the agent-written program",
+ "sections": {
+  "setup": {
+   "label": "Planning",
+   "color": "#8b949e"
+  },
+  "grasp": {
+   "label": "Grasping the globe",
+   "color": "#d29922"
+  },
+  "carry": {
+   "label": "Carrying to the socket",
+   "color": "#58a6ff"
+  },
+  "screw": {
+   "label": "Screwing in",
+   "color": "#a371f7"
+  },
+  "finish": {
+   "label": "Letting go",
+   "color": "#3fb950"
+  }
+ },
+ "lines": [
+  {
+   "text": "def solve():",
+   "indent": 0,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "arm = the hand nearer the bulb; the other rests at home",
+   "indent": 1,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "grip = around the globe above its equator, thumb behind",
+   "indent": 1,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": "fingertip contact points, solved by IK"
+  },
+  {
+   "text": "reach_and_grasp_globe()",
+   "indent": 1,
+   "phases": [
+    "grasp"
+   ],
+   "section": "grasp",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "lift()",
+   "indent": 1,
+   "phases": [
+    "lift"
+   ],
+   "section": "grasp",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "carry_over_socket(); lower_upright_onto_mouth()",
+   "indent": 1,
+   "phases": [
+    "lowered"
+   ],
+   "section": "carry",
+   "block": null,
+   "comment": "closed loop on the bulb's measured pose"
+  },
+  {
+   "text": "repeat until the bulb stops sinking:",
+   "indent": 1,
+   "phases": [
+    "screwed"
+   ],
+   "section": "screw",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "turn_clockwise()",
+   "indent": 2,
+   "phases": [],
+   "section": "screw",
+   "block": null,
+   "comment": "a wrist stroke about the socket's axis"
+  },
+  {
+   "text": "loosen(); turn_back(); regrip()",
+   "indent": 2,
+   "phases": [
+    "rel1"
+   ],
+   "section": "screw",
+   "block": null,
+   "comment": "hand open on the way back"
+  },
+  {
+   "text": "let_go(); go_home()",
+   "indent": 1,
+   "phases": [
+    "final"
+   ],
+   "section": "finish",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "# then the robot holds still while the result is checked",
+   "indent": 1,
+   "phases": [
+    "end"
+   ],
+   "section": "finish",
+   "block": null,
+   "comment": null
+  }
+ ]
+}

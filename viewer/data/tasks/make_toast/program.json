@@ -1,0 +1,165 @@
+{
+ "format": "wv-program-1",
+ "caption": "Simplified from the agent-written program",
+ "sections": {
+  "setup": {
+   "label": "Planning",
+   "color": "#8b949e"
+  },
+  "grasp": {
+   "label": "Picking up a slice",
+   "color": "#d29922"
+  },
+  "load": {
+   "label": "Loading the toaster",
+   "color": "#58a6ff"
+  },
+  "lever": {
+   "label": "Lever and toasting",
+   "color": "#a371f7"
+  },
+  "serve": {
+   "label": "Toast to the plate",
+   "color": "#3fb950"
+  },
+  "finish": {
+   "label": "Finishing",
+   "color": "#6e7681"
+  }
+ },
+ "lines": [
+  {
+   "text": "def solve():",
+   "indent": 0,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "arm = the hand on the bread holder's side",
+   "indent": 1,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": "the other hand will push the lever"
+  },
+  {
+   "text": "slots = the toaster's two slots, the far one first",
+   "indent": 1,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": "measured from the toaster's pose"
+  },
+  {
+   "text": "for each slice of bread:",
+   "indent": 1,
+   "phases": [],
+   "section": "grasp",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "pick_up_slice()",
+   "indent": 2,
+   "phases": [
+    "lift_bread_0",
+    "lift_bread_1"
+   ],
+   "section": "grasp",
+   "block": null,
+   "comment": "pinch it near the top edge, lift 15 cm"
+  },
+  {
+   "text": "lower_into_slot()",
+   "indent": 2,
+   "phases": [
+    "release_bread_0",
+    "release_bread_1"
+   ],
+   "section": "load",
+   "block": null,
+   "comment": "upright over the slot, down, let go"
+  },
+  {
+   "text": "if it missed the slot: grasp it again and try once more",
+   "indent": 2,
+   "phases": [
+    "in_bread_0",
+    "in_bread_1"
+   ],
+   "section": "load",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "other_hand.push_lever_down()",
+   "indent": 1,
+   "phases": [
+    "press"
+   ],
+   "section": "lever",
+   "block": null,
+   "comment": "the loading hand goes home over the top"
+  },
+  {
+   "text": "hover_over_toaster(); wait_for_pop()",
+   "indent": 1,
+   "phases": [
+    "popped"
+   ],
+   "section": "lever",
+   "block": null,
+   "comment": "timed to arrive as the toast pops, about 5 s later"
+  },
+  {
+   "text": "for each slice:",
+   "indent": 1,
+   "phases": [],
+   "section": "serve",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "pull_slice_out()",
+   "indent": 2,
+   "phases": [
+    "out_bread_0",
+    "out_bread_1"
+   ],
+   "section": "serve",
+   "block": null,
+   "comment": "pinch its exposed top, lift clear of the slot"
+  },
+  {
+   "text": "put_on_plate()",
+   "indent": 2,
+   "phases": [
+    "plate_bread_0",
+    "plate_bread_1"
+   ],
+   "section": "serve",
+   "block": null,
+   "comment": "lower flat onto the plate, open the hand"
+  },
+  {
+   "text": "go_home()",
+   "indent": 1,
+   "phases": [],
+   "section": "finish",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "# then the robot holds still while the result is checked",
+   "indent": 1,
+   "phases": [
+    "end"
+   ],
+   "section": "finish",
+   "block": null,
+   "comment": null
+  }
+ ]
+}

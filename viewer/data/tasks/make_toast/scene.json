@@ -1,0 +1,852 @@
+{
+ "format": "wv-scene-2",
+ "frame": "each node's meshes are in its link's frame: the recordings' st_link_pos / st_link_quat (wxyz) place the node in the world (z up)",
+ "files": {
+  "robot": "robot_<variant>.glb (real | standin)",
+  "objects": "objects.glb"
+ },
+ "links": [
+  {
+   "node": "L0",
+   "link": "robot/Base_Mount",
+   "entity": "robot",
+   "faces": 12022,
+   "faces_raw": 15580,
+   "file": "robot"
+  },
+  {
+   "node": "L1",
+   "link": "robot/Base_R",
+   "entity": "robot",
+   "faces": 744,
+   "faces_raw": 4090,
+   "file": "robot"
+  },
+  {
+   "node": "L2",
+   "link": "robot/Link1_R",
+   "entity": "robot",
+   "faces": 2050,
+   "faces_raw": 11270,
+   "file": "robot"
+  },
+  {
+   "node": "L3",
+   "link": "robot/Link2_R",
+   "entity": "robot",
+   "faces": 4652,
+   "faces_raw": 25574,
+   "file": "robot"
+  },
+  {
+   "node": "L4",
+   "link": "robot/Link3_R",
+   "entity": "robot",
+   "faces": 2310,
+   "faces_raw": 12708,
+   "file": "robot"
+  },
+  {
+   "node": "L5",
+   "link": "robot/Link4_R",
+   "entity": "robot",
+   "faces": 4596,
+   "faces_raw": 25268,
+   "file": "robot"
+  },
+  {
+   "node": "L6",
+   "link": "robot/Link5_R",
+   "entity": "robot",
+   "faces": 4354,
+   "faces_raw": 23932,
+   "file": "robot"
+  },
+  {
+   "node": "L7",
+   "link": "robot/Link6_R",
+   "entity": "robot",
+   "faces": 1130,
+   "faces_raw": 6216,
+   "file": "robot"
+  },
+  {
+   "node": "L8",
+   "link": "robot/Link7_R",
+   "entity": "robot",
+   "faces": 9375,
+   "faces_raw": 51546,
+   "file": "robot"
+  },
+  {
+   "node": "L9",
+   "link": "robot/right_wrist_connector",
+   "entity": "robot",
+   "faces": 4636,
+   "faces_raw": 25490,
+   "file": "robot"
+  },
+  {
+   "node": "L10",
+   "link": "robot/right_hand_palm_link",
+   "entity": "robot",
+   "faces": 1526,
+   "faces_raw": 8396,
+   "file": "robot"
+  },
+  {
+   "node": "L11",
+   "link": "robot/right_hand_finger1_link1",
+   "entity": "robot",
+   "faces": 1009,
+   "faces_raw": 5552,
+   "file": "robot"
+  },
+  {
+   "node": "L12",
+   "link": "robot/right_hand_finger1_link2",
+   "entity": "robot",
+   "faces": 354,
+   "faces_raw": 1954,
+   "file": "robot"
+  },
+  {
+   "node": "L13",
+   "link": "robot/right_hand_finger1_link3",
+   "entity": "robot",
+   "faces": 1002,
+   "faces_raw": 5520,
+   "file": "robot"
+  },
+  {
+   "node": "L14",
+   "link": "robot/right_hand_finger1_link4",
+   "entity": "robot",
+   "faces": 1940,
+   "faces_raw": 10676,
+   "file": "robot"
+  },
+  {
+   "node": "L15",
+   "link": "robot/right_hand_finger1_link2_softbody",
+   "entity": "robot",
+   "faces": 1058,
+   "faces_raw": 5820,
+   "file": "robot"
+  },
+  {
+   "node": "L16",
+   "link": "robot/right_hand_finger2_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1064,
+   "file": "robot"
+  },
+  {
+   "node": "L17",
+   "link": "robot/right_hand_finger2_link2",
+   "entity": "robot",
+   "faces": 1044,
+   "faces_raw": 5742,
+   "file": "robot"
+  },
+  {
+   "node": "L18",
+   "link": "robot/right_hand_finger2_link3",
+   "entity": "robot",
+   "faces": 646,
+   "faces_raw": 3556,
+   "file": "robot"
+  },
+  {
+   "node": "L19",
+   "link": "robot/right_hand_finger2_link4",
+   "entity": "robot",
+   "faces": 1826,
+   "faces_raw": 10040,
+   "file": "robot"
+  },
+  {
+   "node": "L20",
+   "link": "robot/right_hand_finger3_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1098,
+   "file": "robot"
+  },
+  {
+   "node": "L21",
+   "link": "robot/right_hand_finger3_link2",
+   "entity": "robot",
+   "faces": 1063,
+   "faces_raw": 5846,
+   "file": "robot"
+  },
+  {
+   "node": "L22",
+   "link": "robot/right_hand_finger3_link3",
+   "entity": "robot",
+   "faces": 658,
+   "faces_raw": 3624,
+   "file": "robot"
+  },
+  {
+   "node": "L23",
+   "link": "robot/right_hand_finger3_link4",
+   "entity": "robot",
+   "faces": 1848,
+   "faces_raw": 10168,
+   "file": "robot"
+  },
+  {
+   "node": "L24",
+   "link": "robot/right_hand_finger4_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1068,
+   "file": "robot"
+  },
+  {
+   "node": "L25",
+   "link": "robot/right_hand_finger4_link2",
+   "entity": "robot",
+   "faces": 1054,
+   "faces_raw": 5800,
+   "file": "robot"
+  },
+  {
+   "node": "L26",
+   "link": "robot/right_hand_finger4_link3",
+   "entity": "robot",
+   "faces": 646,
+   "faces_raw": 3554,
+   "file": "robot"
+  },
+  {
+   "node": "L27",
+   "link": "robot/right_hand_finger4_link4",
+   "entity": "robot",
+   "faces": 1832,
+   "faces_raw": 10076,
+   "file": "robot"
+  },
+  {
+   "node": "L28",
+   "link": "robot/right_hand_finger5_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1068,
+   "file": "robot"
+  },
+  {
+   "node": "L29",
+   "link": "robot/right_hand_finger5_link2",
+   "entity": "robot",
+   "faces": 1053,
+   "faces_raw": 5790,
+   "file": "robot"
+  },
+  {
+   "node": "L30",
+   "link": "robot/right_hand_finger5_link3",
+   "entity": "robot",
+   "faces": 650,
+   "faces_raw": 3582,
+   "file": "robot"
+  },
+  {
+   "node": "L31",
+   "link": "robot/right_hand_finger5_link4",
+   "entity": "robot",
+   "faces": 1866,
+   "faces_raw": 10268,
+   "file": "robot"
+  },
+  {
+   "node": "L32",
+   "link": "robot/Base_L",
+   "entity": "robot",
+   "faces": 744,
+   "faces_raw": 4090,
+   "file": "robot"
+  },
+  {
+   "node": "L33",
+   "link": "robot/Link1_L",
+   "entity": "robot",
+   "faces": 2050,
+   "faces_raw": 11270,
+   "file": "robot"
+  },
+  {
+   "node": "L34",
+   "link": "robot/Link2_L",
+   "entity": "robot",
+   "faces": 4652,
+   "faces_raw": 25574,
+   "file": "robot"
+  },
+  {
+   "node": "L35",
+   "link": "robot/Link3_L",
+   "entity": "robot",
+   "faces": 2310,
+   "faces_raw": 12708,
+   "file": "robot"
+  },
+  {
+   "node": "L36",
+   "link": "robot/Link4_L",
+   "entity": "robot",
+   "faces": 4596,
+   "faces_raw": 25268,
+   "file": "robot"
+  },
+  {
+   "node": "L37",
+   "link": "robot/Link5_L",
+   "entity": "robot",
+   "faces": 4278,
+   "faces_raw": 23520,
+   "file": "robot"
+  },
+  {
+   "node": "L38",
+   "link": "robot/Link6_L",
+   "entity": "robot",
+   "faces": 1130,
+   "faces_raw": 6216,
+   "file": "robot"
+  },
+  {
+   "node": "L39",
+   "link": "robot/Link7_L",
+   "entity": "robot",
+   "faces": 9338,
+   "faces_raw": 51142,
+   "file": "robot"
+  },
+  {
+   "node": "L40",
+   "link": "robot/left_wrist_connector",
+   "entity": "robot",
+   "faces": 4636,
+   "faces_raw": 25490,
+   "file": "robot"
+  },
+  {
+   "node": "L41",
+   "link": "robot/left_hand_palm_link",
+   "entity": "robot",
+   "faces": 1524,
+   "faces_raw": 8390,
+   "file": "robot"
+  },
+  {
+   "node": "L42",
+   "link": "robot/left_hand_finger1_link1",
+   "entity": "robot",
+   "faces": 1148,
+   "faces_raw": 6316,
+   "file": "robot"
+  },
+  {
+   "node": "L43",
+   "link": "robot/left_hand_finger1_link2",
+   "entity": "robot",
+   "faces": 356,
+   "faces_raw": 1958,
+   "file": "robot"
+  },
+  {
+   "node": "L44",
+   "link": "robot/left_hand_finger1_link3",
+   "entity": "robot",
+   "faces": 1014,
+   "faces_raw": 5584,
+   "file": "robot"
+  },
+  {
+   "node": "L45",
+   "link": "robot/left_hand_finger1_link4",
+   "entity": "robot",
+   "faces": 1912,
+   "faces_raw": 10520,
+   "file": "robot"
+  },
+  {
+   "node": "L46",
+   "link": "robot/left_hand_finger1_link2_softbody",
+   "entity": "robot",
+   "faces": 1032,
+   "faces_raw": 5676,
+   "file": "robot"
+  },
+  {
+   "node": "L47",
+   "link": "robot/left_hand_finger2_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1056,
+   "file": "robot"
+  },
+  {
+   "node": "L48",
+   "link": "robot/left_hand_finger2_link2",
+   "entity": "robot",
+   "faces": 1080,
+   "faces_raw": 5938,
+   "file": "robot"
+  },
+  {
+   "node": "L49",
+   "link": "robot/left_hand_finger2_link3",
+   "entity": "robot",
+   "faces": 652,
+   "faces_raw": 3586,
+   "file": "robot"
+  },
+  {
+   "node": "L50",
+   "link": "robot/left_hand_finger2_link4",
+   "entity": "robot",
+   "faces": 1864,
+   "faces_raw": 10256,
+   "file": "robot"
+  },
+  {
+   "node": "L51",
+   "link": "robot/left_hand_finger3_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1096,
+   "file": "robot"
+  },
+  {
+   "node": "L52",
+   "link": "robot/left_hand_finger3_link2",
+   "entity": "robot",
+   "faces": 1107,
+   "faces_raw": 6086,
+   "file": "robot"
+  },
+  {
+   "node": "L53",
+   "link": "robot/left_hand_finger3_link3",
+   "entity": "robot",
+   "faces": 666,
+   "faces_raw": 3670,
+   "file": "robot"
+  },
+  {
+   "node": "L54",
+   "link": "robot/left_hand_finger3_link4",
+   "entity": "robot",
+   "faces": 1892,
+   "faces_raw": 10410,
+   "file": "robot"
+  },
+  {
+   "node": "L55",
+   "link": "robot/left_hand_finger4_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1068,
+   "file": "robot"
+  },
+  {
+   "node": "L56",
+   "link": "robot/left_hand_finger4_link2",
+   "entity": "robot",
+   "faces": 1084,
+   "faces_raw": 5968,
+   "file": "robot"
+  },
+  {
+   "node": "L57",
+   "link": "robot/left_hand_finger4_link3",
+   "entity": "robot",
+   "faces": 658,
+   "faces_raw": 3622,
+   "file": "robot"
+  },
+  {
+   "node": "L58",
+   "link": "robot/left_hand_finger4_link4",
+   "entity": "robot",
+   "faces": 1866,
+   "faces_raw": 10266,
+   "file": "robot"
+  },
+  {
+   "node": "L59",
+   "link": "robot/left_hand_finger5_link1",
+   "entity": "robot",
+   "faces": 200,
+   "faces_raw": 1058,
+   "file": "robot"
+  },
+  {
+   "node": "L60",
+   "link": "robot/left_hand_finger5_link2",
+   "entity": "robot",
+   "faces": 1088,
+   "faces_raw": 5988,
+   "file": "robot"
+  },
+  {
+   "node": "L61",
+   "link": "robot/left_hand_finger5_link3",
+   "entity": "robot",
+   "faces": 666,
+   "faces_raw": 3670,
+   "file": "robot"
+  },
+  {
+   "node": "L62",
+   "link": "robot/left_hand_finger5_link4",
+   "entity": "robot",
+   "faces": 1924,
+   "faces_raw": 10590,
+   "file": "robot"
+  },
+  {
+   "node": "L63",
+   "link": "bread_0/bread",
+   "entity": "bread_0",
+   "faces": 6000,
+   "faces_raw": 11238,
+   "file": "objects"
+  },
+  {
+   "node": "L64",
+   "link": "bread_1/bread",
+   "entity": "bread_1",
+   "faces": 6000,
+   "faces_raw": 11238,
+   "file": "objects"
+  },
+  {
+   "node": "L65",
+   "link": "holder_base/box_baselink",
+   "entity": "holder_base",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L66",
+   "link": "holder_wall_0/box_baselink",
+   "entity": "holder_wall_0",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L67",
+   "link": "holder_wall_1/box_baselink",
+   "entity": "holder_wall_1",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L68",
+   "link": "holder_wall_2/box_baselink",
+   "entity": "holder_wall_2",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L69",
+   "link": "plate/base_link",
+   "entity": "plate",
+   "faces": 6000,
+   "faces_raw": 16384,
+   "file": "objects"
+  },
+  {
+   "node": "L70",
+   "link": "table/table_top",
+   "entity": "table",
+   "faces": 9008,
+   "faces_raw": 9008,
+   "file": "objects"
+  },
+  {
+   "node": "L71",
+   "link": "toaster/_World_part_00",
+   "entity": "toaster",
+   "faces": 13960,
+   "faces_raw": 13960,
+   "file": "objects"
+  },
+  {
+   "node": "L72",
+   "link": "toaster/_World_part_01",
+   "entity": "toaster",
+   "faces": 786,
+   "faces_raw": 786,
+   "file": "objects"
+  },
+  {
+   "node": "L73",
+   "link": "toaster/_World_part_02",
+   "entity": "toaster",
+   "faces": 2160,
+   "faces_raw": 2160,
+   "file": "objects"
+  },
+  {
+   "node": "L74",
+   "link": "toaster/_World_part_04",
+   "entity": "toaster",
+   "faces": 440,
+   "faces_raw": 440,
+   "file": "objects"
+  },
+  {
+   "node": "L75",
+   "link": "toaster/_World_part_03",
+   "entity": "toaster",
+   "faces": 884,
+   "faces_raw": 884,
+   "file": "objects"
+  },
+  {
+   "node": "L76",
+   "link": "toaster_liner_0/box_baselink",
+   "entity": "toaster_liner_0",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L77",
+   "link": "toaster_liner_1/box_baselink",
+   "entity": "toaster_liner_1",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L78",
+   "link": "toaster_liner_2/box_baselink",
+   "entity": "toaster_liner_2",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L79",
+   "link": "toaster_liner_3/box_baselink",
+   "entity": "toaster_liner_3",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L80",
+   "link": "toaster_liner_4/box_baselink",
+   "entity": "toaster_liner_4",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L81",
+   "link": "toaster_liner_5/box_baselink",
+   "entity": "toaster_liner_5",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L82",
+   "link": "toaster_liner_6/box_baselink",
+   "entity": "toaster_liner_6",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  },
+  {
+   "node": "L83",
+   "link": "toaster_liner_7/box_baselink",
+   "entity": "toaster_liner_7",
+   "faces": 12,
+   "faces_raw": 12,
+   "file": "objects"
+  }
+ ],
+ "faces_raw": 696228,
+ "faces": {
+  "robot_real": 123811,
+  "robot_standin": 12866,
+  "objects": 45382
+ },
+ "glb_bytes": {
+  "robot_real": 2082076,
+  "robot_standin": 249092,
+  "objects": 724608
+ },
+ "budget": 160000,
+ "entities": [
+  "robot",
+  "bread_0",
+  "bread_1",
+  "holder_base",
+  "holder_wall_0",
+  "holder_wall_1",
+  "holder_wall_2",
+  "plate",
+  "table",
+  "toaster",
+  "toaster_liner_0",
+  "toaster_liner_1",
+  "toaster_liner_2",
+  "toaster_liner_3",
+  "toaster_liner_4",
+  "toaster_liner_5",
+  "toaster_liner_6",
+  "toaster_liner_7"
+ ],
+ "all_links": {
+  "robot": [
+   "robot/World",
+   "robot/Base_Mount",
+   "robot/Base_R",
+   "robot/Link1_R",
+   "robot/Link2_R",
+   "robot/Link3_R",
+   "robot/Link4_R",
+   "robot/Link5_R",
+   "robot/Link6_R",
+   "robot/Link7_R",
+   "robot/EEF_R",
+   "robot/right_wrist_connector",
+   "robot/right_hand_palm_link",
+   "robot/right_hand_finger1_link1",
+   "robot/right_hand_finger1_link2",
+   "robot/right_hand_finger1_link3",
+   "robot/right_hand_finger1_link4",
+   "robot/right_hand_finger1_tip_link",
+   "robot/right_hand_finger1_link2_softbody",
+   "robot/right_hand_finger2_link1",
+   "robot/right_hand_finger2_link2",
+   "robot/right_hand_finger2_link3",
+   "robot/right_hand_finger2_link4",
+   "robot/right_hand_finger2_tip_link",
+   "robot/right_hand_finger3_link1",
+   "robot/right_hand_finger3_link2",
+   "robot/right_hand_finger3_link3",
+   "robot/right_hand_finger3_link4",
+   "robot/right_hand_finger3_tip_link",
+   "robot/right_hand_finger4_link1",
+   "robot/right_hand_finger4_link2",
+   "robot/right_hand_finger4_link3",
+   "robot/right_hand_finger4_link4",
+   "robot/right_hand_finger4_tip_link",
+   "robot/right_hand_finger5_link1",
+   "robot/right_hand_finger5_link2",
+   "robot/right_hand_finger5_link3",
+   "robot/right_hand_finger5_link4",
+   "robot/right_hand_finger5_tip_link",
+   "robot/wrist_right_camera",
+   "robot/Base_L",
+   "robot/Link1_L",
+   "robot/Link2_L",
+   "robot/Link3_L",
+   "robot/Link4_L",
+   "robot/Link5_L",
+   "robot/Link6_L",
+   "robot/Link7_L",
+   "robot/EEF_L",
+   "robot/left_wrist_connector",
+   "robot/left_hand_palm_link",
+   "robot/left_hand_finger1_link1",
+   "robot/left_hand_finger1_link2",
+   "robot/left_hand_finger1_link3",
+   "robot/left_hand_finger1_link4",
+   "robot/left_hand_finger1_tip_link",
+   "robot/left_hand_finger1_link2_softbody",
+   "robot/left_hand_finger2_link1",
+   "robot/left_hand_finger2_link2",
+   "robot/left_hand_finger2_link3",
+   "robot/left_hand_finger2_link4",
+   "robot/left_hand_finger2_tip_link",
+   "robot/left_hand_finger3_link1",
+   "robot/left_hand_finger3_link2",
+   "robot/left_hand_finger3_link3",
+   "robot/left_hand_finger3_link4",
+   "robot/left_hand_finger3_tip_link",
+   "robot/left_hand_finger4_link1",
+   "robot/left_hand_finger4_link2",
+   "robot/left_hand_finger4_link3",
+   "robot/left_hand_finger4_link4",
+   "robot/left_hand_finger4_tip_link",
+   "robot/left_hand_finger5_link1",
+   "robot/left_hand_finger5_link2",
+   "robot/left_hand_finger5_link3",
+   "robot/left_hand_finger5_link4",
+   "robot/left_hand_finger5_tip_link",
+   "robot/wrist_left_camera",
+   "robot/ego_camera"
+  ],
+  "bread_0": [
+   "bread_0/bread"
+  ],
+  "bread_1": [
+   "bread_1/bread"
+  ],
+  "holder_base": [
+   "holder_base/box_baselink"
+  ],
+  "holder_wall_0": [
+   "holder_wall_0/box_baselink"
+  ],
+  "holder_wall_1": [
+   "holder_wall_1/box_baselink"
+  ],
+  "holder_wall_2": [
+   "holder_wall_2/box_baselink"
+  ],
+  "plate": [
+   "plate/base_link"
+  ],
+  "table": [
+   "table/table_top"
+  ],
+  "toaster": [
+   "toaster/_World_part_00",
+   "toaster/_World_part_01",
+   "toaster/_World_part_02",
+   "toaster/_World_part_04",
+   "toaster/_World_part_03"
+  ],
+  "toaster_liner_0": [
+   "toaster_liner_0/box_baselink"
+  ],
+  "toaster_liner_1": [
+   "toaster_liner_1/box_baselink"
+  ],
+  "toaster_liner_2": [
+   "toaster_liner_2/box_baselink"
+  ],
+  "toaster_liner_3": [
+   "toaster_liner_3/box_baselink"
+  ],
+  "toaster_liner_4": [
+   "toaster_liner_4/box_baselink"
+  ],
+  "toaster_liner_5": [
+   "toaster_liner_5/box_baselink"
+  ],
+  "toaster_liner_6": [
+   "toaster_liner_6/box_baselink"
+  ],
+  "toaster_liner_7": [
+   "toaster_liner_7/box_baselink"
+  ]
+ }
+}

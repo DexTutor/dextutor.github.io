@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DexTutor: move the marker (interactive rollout viewer)</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<main id="app">
+  <header>
+    <h1 id="title">Move the marker to the blue holder</h1>
+    <p class="sub" id="sub">Drag the <span class="blue">blue holder</span> anywhere on the table, then press <b>Run</b>.</p>
+    <nav id="tasks" class="tasks" role="tablist" aria-label="Tasks" hidden></nav>
+  </header>
+  <div id="viewRow">
+  <div id="stageWrap">
+  <section id="stage">
+    <canvas id="view" aria-label="3D view of the robot, the table, the marker and the holders"></canvas>
+    <div id="hud">
+      <div id="stageLabel" class="pill" hidden></div>
+    </div>
+    <div id="hint" class="pill">Drag the blue holder</div>
+    <div id="loading">Loading the scene…</div>
+  </section>
+  <div id="badge" hidden></div>
+  </div>
+  <aside id="codePanel" aria-label="The robot's program, simplified">
+    <div class="codeHead"><span class="title">Program</span><span id="codeCaption" class="cap"></span></div>
+    <div id="codeScroll"><div id="hl"></div><div id="code"></div></div>
+    <div class="codeFoot">Click a line to jump to it. Dimmed lines did not run in this rollout.</div>
+  </aside>
+  </div>
+  <section id="controls">
+    <button id="run" class="primary" disabled>Run</button>
+    <button id="pause" disabled aria-label="Pause">Pause</button>
+    <div class="speed" role="group" aria-label="Playback speed">
+      <button id="s1" class="on">1×</button><button id="s2">2×</button>
+    </div>
+    <input id="scrub" type="range" min="0" max="0" value="0" step="1" disabled aria-label="Scrub">
+    <span id="clock">0.0 s</span>
+  </section>
+  <section id="plotWrap">
+    <canvas id="plot" aria-label="Task progress over time"></canvas>
+  </section>
+  <p id="cellInfo"></p>
+  <p id="about">About this demo: every frame is a recorded physics simulation of one robot program written by our
+    coding agent, run unchanged. We simulated <span id="nCells">the</span> placements of the blue holder in advance;
+    your drop plays the nearest one. Progress is computed from the simulated object positions. Each rollout is judged
+    twice: by the task's own success check, and by an agent-written spec, a success test our agent wrote from the
+    task's one-sentence instruction.</p>
+</main>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>

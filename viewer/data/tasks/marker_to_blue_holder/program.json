@@ -1,0 +1,262 @@
+{
+ "format": "wv-program-1",
+ "caption": "Simplified from the agent-written program",
+ "sections": {
+  "setup": {
+   "label": "Planning",
+   "color": "#8b949e"
+  },
+  "reach": {
+   "label": "Reaching",
+   "color": "#79c0ff"
+  },
+  "lift": {
+   "label": "Lifting",
+   "color": "#d29922"
+  },
+  "handover": {
+   "label": "Handing over",
+   "color": "#a371f7"
+  },
+  "carry": {
+   "label": "Carrying",
+   "color": "#58a6ff"
+  },
+  "insert": {
+   "label": "Inserting",
+   "color": "#3fb950"
+  },
+  "finish": {
+   "label": "Finishing",
+   "color": "#6e7681"
+  }
+ },
+ "lines": [
+  {
+   "text": "def solve():",
+   "indent": 0,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "arm = the hand on the marker's side",
+   "indent": 1,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "repeat until the marker is held up:",
+   "indent": 1,
+   "phases": [],
+   "section": "reach",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "if first try:",
+   "indent": 2,
+   "phases": [],
+   "section": "reach",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "reach_above_marker()",
+   "indent": 3,
+   "phases": [
+    "reach"
+   ],
+   "section": "reach",
+   "block": null,
+   "comment": "hand open, 10 cm above its top"
+  },
+  {
+   "text": "descend_around_top()",
+   "indent": 3,
+   "phases": [
+    "descend"
+   ],
+   "section": "reach",
+   "block": null,
+   "comment": "marker top between the fingers"
+  },
+  {
+   "text": "pinch_marker()",
+   "indent": 3,
+   "phases": [
+    "close"
+   ],
+   "section": "reach",
+   "block": null,
+   "comment": "2 cm below the top"
+  },
+  {
+   "text": "else:  # it slipped",
+   "indent": 2,
+   "phases": [],
+   "section": "reach",
+   "block": "regrasp",
+   "comment": null
+  },
+  {
+   "text": "let_go(); rise_above_marker()",
+   "indent": 3,
+   "phases": [
+    "let_go",
+    "regrasp_up"
+   ],
+   "section": "reach",
+   "block": "regrasp",
+   "comment": "wait until it stops rocking"
+  },
+  {
+   "text": "come_down_along_its_axis()",
+   "indent": 3,
+   "phases": [
+    "regrasp_over",
+    "regrasp_down"
+   ],
+   "section": "reach",
+   "block": "regrasp",
+   "comment": null
+  },
+  {
+   "text": "pinch_marker()",
+   "indent": 3,
+   "phases": [
+    "regrasp_close"
+   ],
+   "section": "reach",
+   "block": "regrasp",
+   "comment": null
+  },
+  {
+   "text": "lift_with_care()",
+   "indent": 2,
+   "phases": [
+    "lift"
+   ],
+   "section": "lift",
+   "block": null,
+   "comment": "first 3 cm slowly; stop if it stays behind"
+  },
+  {
+   "text": "if blue holder is over 30 cm past the middle:",
+   "indent": 1,
+   "phases": [],
+   "section": "handover",
+   "block": "handover",
+   "comment": null
+  },
+  {
+   "text": "bring_marker_to_middle()",
+   "indent": 2,
+   "phases": [
+    "handover_carry"
+   ],
+   "section": "handover",
+   "block": "handover",
+   "comment": "other hand comes up open"
+  },
+  {
+   "text": "other_hand_takes_it()",
+   "indent": 2,
+   "phases": [
+    "handover_in",
+    "handover_close"
+   ],
+   "section": "handover",
+   "block": "handover",
+   "comment": null
+  },
+  {
+   "text": "let_go_and_clear()",
+   "indent": 2,
+   "phases": [
+    "handover_release",
+    "handover_clear"
+   ],
+   "section": "handover",
+   "block": "handover",
+   "comment": null
+  },
+  {
+   "text": "carry_over_blue_holder()",
+   "indent": 1,
+   "phases": [
+    "carry",
+    "level"
+   ],
+   "section": "carry",
+   "block": null,
+   "comment": "2.5 cm above the rims"
+  },
+  {
+   "text": "align_over_mouth()",
+   "indent": 1,
+   "phases": [
+    "align"
+   ],
+   "section": "carry",
+   "block": null,
+   "comment": "small corrections, up to 2 passes"
+  },
+  {
+   "text": "lower_into_holder()",
+   "indent": 1,
+   "phases": [
+    "lower"
+   ],
+   "section": "insert",
+   "block": null,
+   "comment": "bottom 8 cm below the rim"
+  },
+  {
+   "text": "if still high: lower_more()",
+   "indent": 1,
+   "phases": [
+    "lower_more"
+   ],
+   "section": "insert",
+   "block": "lower_more",
+   "comment": null
+  },
+  {
+   "text": "open_hand(); retreat_up()",
+   "indent": 1,
+   "phases": [
+    "open",
+    "retreat"
+   ],
+   "section": "insert",
+   "block": null,
+   "comment": "straight up, not dragging it"
+  },
+  {
+   "text": "if time is left: go_home()",
+   "indent": 1,
+   "phases": [
+    "home"
+   ],
+   "section": "finish",
+   "block": "home",
+   "comment": null
+  },
+  {
+   "text": "# then the robot holds still while the result is checked",
+   "indent": 1,
+   "phases": [
+    "end"
+   ],
+   "section": "finish",
+   "block": null,
+   "comment": null
+  }
+ ],
+ "end_phase": "end",
+ "notes": "Each line lists the program's own move names it covers (the program logs each move's name and the step it ended on). 'end' is the time after the program returns. A line with a 'block' is dimmed in a rollout where none of the block's moves ran."
+}

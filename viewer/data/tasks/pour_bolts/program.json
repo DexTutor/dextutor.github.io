@@ -1,0 +1,140 @@
+{
+ "format": "wv-program-1",
+ "caption": "Simplified from the agent-written program",
+ "end_phase": "end",
+ "notes": "Each line lists the program's phases it covers: the viewer's wrapper prints a phase when the program's grasp-and-lift and its pour return.",
+ "sections": {
+  "setup": {
+   "label": "Planning",
+   "color": "#8b949e"
+  },
+  "grasp": {
+   "label": "Taking the mug",
+   "color": "#79c0ff"
+  },
+  "pour": {
+   "label": "Pouring",
+   "color": "#58a6ff"
+  },
+  "finish": {
+   "label": "Finishing",
+   "color": "#3fb950"
+  }
+ },
+ "lines": [
+  {
+   "text": "def solve():",
+   "indent": 0,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "mug, bowl = their poses on the table",
+   "indent": 1,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "grasp = a collision-free hold on the mug's rim",
+   "indent": 1,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": "side grasps, pitched and rolled when the table is crowded"
+  },
+  {
+   "text": "take_rim():",
+   "indent": 1,
+   "phases": [
+    "grasp"
+   ],
+   "section": "grasp",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "reach, seat the thumb inside the mouth",
+   "indent": 2,
+   "phases": [
+    "grasp"
+   ],
+   "section": "grasp",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "close the fingers on the outside, lift 12 cm",
+   "indent": 2,
+   "phases": [
+    "grasp"
+   ],
+   "section": "grasp",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "pour():",
+   "indent": 1,
+   "phases": [
+    "pour"
+   ],
+   "section": "pour",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "carry the mug over the bowl",
+   "indent": 2,
+   "phases": [
+    "pour"
+   ],
+   "section": "pour",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "tip it along a reachable axis, following the measured rim",
+   "indent": 2,
+   "phases": [
+    "pour"
+   ],
+   "section": "pour",
+   "block": null,
+   "comment": "turns the mug around the bowl if the wrist cannot invert it"
+  },
+  {
+   "text": "if a bolt is wedged: right the mug, ease the thumb, tip again",
+   "indent": 2,
+   "phases": [
+    "pour"
+   ],
+   "section": "pour",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "right the empty mug, clear of the bowl",
+   "indent": 2,
+   "phases": [
+    "pour"
+   ],
+   "section": "pour",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "# then the robot holds still while the result is checked",
+   "indent": 1,
+   "phases": [
+    "end"
+   ],
+   "section": "finish",
+   "block": null,
+   "comment": null
+  }
+ ]
+}

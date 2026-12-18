@@ -1,0 +1,177 @@
+{
+ "format": "wv-program-1",
+ "caption": "Simplified from the agent-written program",
+ "sections": {
+  "setup": {
+   "label": "Hand-over",
+   "color": "#8b949e"
+  },
+  "dig": {
+   "label": "Scooping",
+   "color": "#d29922"
+  },
+  "fix": {
+   "label": "Adjusting the load",
+   "color": "#a371f7"
+  },
+  "pour": {
+   "label": "Pouring",
+   "color": "#3fb950"
+  },
+  "finish": {
+   "label": "Finishing",
+   "color": "#6e7681"
+  }
+ },
+ "lines": [
+  {
+   "text": "def solve():",
+   "indent": 0,
+   "phases": [],
+   "section": "setup",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "hand_over_scoop()",
+   "indent": 1,
+   "phases": [
+    "hand_over"
+   ],
+   "section": "setup",
+   "block": null,
+   "comment": "one hand picks it up, the other takes it"
+  },
+  {
+   "text": "while the scale reads under 50 g:",
+   "indent": 1,
+   "phases": [],
+   "section": "dig",
+   "block": null,
+   "comment": null
+  },
+  {
+   "text": "dig_into_bin()",
+   "indent": 2,
+   "phases": [
+    "dig1",
+    "dig2",
+    "dig3",
+    "dig4",
+    "dig5",
+    "dig6",
+    "dig7",
+    "dig8",
+    "dig9",
+    "dig10"
+   ],
+   "section": "dig",
+   "block": null,
+   "comment": "blade in low, sweep, tilt up"
+  },
+  {
+   "text": "if the scoop turned in the hand: set it down and regrip",
+   "indent": 2,
+   "phases": [
+    "reseat1",
+    "reseat2",
+    "reseat3",
+    "reseat4",
+    "reseat5",
+    "reseat6",
+    "reseat7",
+    "reseat8",
+    "reseat9",
+    "reseat10"
+   ],
+   "section": "fix",
+   "block": "reseat",
+   "comment": null
+  },
+  {
+   "text": "while too many beads, or one rides on the others:",
+   "indent": 2,
+   "phases": [],
+   "section": "fix",
+   "block": "trim",
+   "comment": null
+  },
+  {
+   "text": "tip_until_one_drops()",
+   "indent": 3,
+   "phases": [
+    "trim1",
+    "trim2",
+    "trim3",
+    "trim4",
+    "trim5",
+    "trim6",
+    "trim7",
+    "trim8",
+    "trim9",
+    "trim10"
+   ],
+   "section": "fix",
+   "block": "trim",
+   "comment": "short pulses over the bin"
+  },
+  {
+   "text": "pour_into_bowl()",
+   "indent": 2,
+   "phases": [
+    "pour1",
+    "pour2",
+    "pour3",
+    "pour4",
+    "pour5",
+    "pour6",
+    "pour7",
+    "pour8",
+    "pour9",
+    "pour10"
+   ],
+   "section": "pour",
+   "block": null,
+   "comment": "tip just short of the bowl's centre"
+  },
+  {
+   "text": "if beads are left on the blade: empty it into the bin",
+   "indent": 2,
+   "phases": [
+    "dump1",
+    "dump2",
+    "dump3",
+    "dump4",
+    "dump5",
+    "dump6",
+    "dump7",
+    "dump8",
+    "dump9",
+    "dump10"
+   ],
+   "section": "fix",
+   "block": "dump",
+   "comment": null
+  },
+  {
+   "text": "rest()",
+   "indent": 1,
+   "phases": [
+    "rest"
+   ],
+   "section": "finish",
+   "block": null,
+   "comment": "scoop held still away from the scale"
+  },
+  {
+   "text": "# then the robot holds still while the result is checked",
+   "indent": 1,
+   "phases": [
+    "end"
+   ],
+   "section": "finish",
+   "block": null,
+   "comment": null
+  }
+ ]
+}
